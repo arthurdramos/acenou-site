@@ -118,14 +118,15 @@
   @media(max-width:860px){.dores{grid-template-columns:1fr}}
 
   /* serviços */
-  .servicos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  .servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
   .card{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:32px;box-shadow:var(--sombra)}
   .card .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.6rem;margin-bottom:18px}
   .card h3{font-size:1.25rem;margin-bottom:10px}
   .card p{color:var(--cinza);margin-bottom:14px}
   .card ul{list-style:none;display:grid;gap:7px;font-size:.95rem}
   .card li::before{content:"✓";color:var(--zap-escuro);font-weight:700;margin-right:8px}
-  @media(max-width:860px){.servicos{grid-template-columns:1fr}}
+  @media(max-width:1000px){.servicos{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.servicos{grid-template-columns:1fr}}
 
   /* nichos */
   .nichos{background:#fff;border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
@@ -167,6 +168,16 @@
   .so-bot .btn{padding:12px 22px;font-size:.95rem}
   .pagamento{margin-top:28px;text-align:center;color:var(--cinza);font-size:.95rem}
   @media(max-width:860px){.precos{grid-template-columns:1fr}}
+  .preco .nota-card{font-size:.85rem;color:var(--cinza);margin:-12px 0 18px}
+  .avulsos-tit{text-align:center;font-size:1.15rem;margin-top:46px}
+  .avulsos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+  .avulso{background:var(--creme);border:1px solid var(--borda);border-radius:var(--raio);padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+  .avulso h4{font-size:1.05rem}
+  .avulso p{color:var(--cinza);font-size:.92rem;flex:1}
+  .avulso .av-preco{font-weight:800;color:var(--azul);font-size:1.25rem}
+  .avulso .av-preco small{font-weight:500;color:var(--cinza);font-size:.82rem}
+  .avulso .btn{justify-content:center;padding:10px 18px;font-size:.92rem;margin-top:6px}
+  @media(max-width:860px){.avulsos{grid-template-columns:1fr}}
 
   /* quem faz */
   .quem{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
@@ -236,7 +247,7 @@
     <div>
       <span class="tag">📍 Based in São Paulo, Brazil · Working with clients in Brazil and abroad</span>
       <h1>Your customer waved,<br><span>you answered.</span></h1>
-      <p>Websites and automatic WhatsApp customer service for <strong>pet shops</strong>, <strong>beauty clinics</strong> and local service businesses. Your business shows up on Google and answers customers right away, even when you're busy.</p>
+      <p>Websites and automatic WhatsApp customer service for <strong>pet shops</strong>, <strong>beauty clinics</strong> and local service businesses. Your business shows up on Google Maps and answers customers right away, even when you're busy.</p>
       <div class="hero-ctas">
         <a class="btn btn-zap zap-link" data-msg="Hi! I'd like to see a free website sample for my business." href="#">
           <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.3 13H13v4.3c0 .6-.4 1-1 1s-1-.4-1-1V13H6.7c-.6 0-1-.4-1-1s.4-1 1-1H11V6.7c0-.6.4-1 1-1s1 .4 1 1V11h4.3c.6 0 1 .4 1 1s-.4 1-1 1z"/></svg>
@@ -294,6 +305,12 @@
       <h3>Professional website</h3>
       <p>A beautiful, fast page that looks like your business.</p>
       <ul><li>Services and prices</li><li>Photos of your work</li><li>Map and opening hours</li><li>Book-on-WhatsApp button</li><li>Works perfectly on mobile</li></ul>
+    </div>
+    <div class="card">
+      <div class="icone">📍</div>
+      <h3>Google Business Profile</h3>
+      <p>Your business on Google Maps when customers search "near me".</p>
+      <ul><li>Complete, verified profile</li><li>Services, prices and hours</li><li>Photos of your work</li><li>WhatsApp button</li><li>Reviews answered (monthly plans)</li></ul>
     </div>
     <div class="card">
       <div class="icone">🤖</div>
@@ -363,36 +380,44 @@
   <div class="wrap precos">
     <div class="preco">
       <h3>Website</h3>
-      <p class="desc">To show up on Google and build trust.</p>
+      <p class="desc">Your professional home on the web, to build trust.</p>
       <span class="a-partir">starting at</span>
       <div class="valor">$497</div>
       <span class="a-partir">one-time payment</span>
       <ul><li>One-page website</li><li>Services, photos, map and hours</li><li>WhatsApp button</li><li>Mobile-optimized</li><li>Tweaks included in the 1st month</li></ul>
+      <p class="nota-card">📍 To show up on Google Maps, add a Google Business Profile ($297).</p>
       <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Website plan." href="#">I want this</a>
     </div>
     <div class="preco destaque">
       <span class="selo">⭐ Most complete</span>
-      <h3>Website + Chatbot</h3>
-      <p class="desc">To be found and answer instantly, 24/7.</p>
+      <h3>Website + Chatbot + Google</h3>
+      <p class="desc">To show up on Google Maps and answer instantly, 24/7.</p>
       <span class="a-partir">starting at</span>
       <div class="valor">$997</div>
       <span class="a-partir">setup</span>
-      <div class="mais">+ $99<small style="font-weight:500;color:var(--cinza)">/month</small></div>
-      <ul><li>Everything in the Website plan</li><li>Chatbot on your WhatsApp</li><li>Answers prices and hours</li><li>Automatic booking</li><li>Maintenance included</li></ul>
-      <a class="btn btn-zap zap-link" data-msg="Hi! I'm interested in the Website + Chatbot plan." href="#" style="justify-content:center">I want this</a>
+      <div class="mais">+ $119<small style="font-weight:500;color:var(--cinza)">/month</small></div>
+      <ul><li>One-page website</li><li>Your business on Google Maps</li><li>Chatbot on your WhatsApp</li><li>Automatic booking</li><li>Google kept fresh every month: photos, updates and reviews</li><li>Website maintenance included</li></ul>
+      <a class="btn btn-zap zap-link" data-msg="Hi! I'm interested in the Website + Chatbot + Google plan." href="#" style="justify-content:center">I want this</a>
     </div>
     <div class="preco">
-      <h3>Chatbot only</h3>
-      <p class="desc">For those who already have a website and want to answer instantly, 24/7.</p>
+      <h3>Chatbot + Google</h3>
+      <p class="desc">For Instagram-first businesses: on the map and answering instantly.</p>
       <span class="a-partir">starting at</span>
-      <div class="valor">$697</div>
+      <div class="valor">$897</div>
       <span class="a-partir">setup</span>
-      <div class="mais">+ $99<small style="font-weight:500;color:var(--cinza)">/month</small></div>
-      <ul><li>Chatbot on your WhatsApp</li><li>Answers prices and hours</li><li>Automatic booking</li><li>Hands over to you when needed</li><li>Works with or without a website</li></ul>
-      <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Chatbot only plan." href="#">I want this</a>
+      <div class="mais">+ $119<small style="font-weight:500;color:var(--cinza)">/month</small></div>
+      <ul><li>Your business on Google Maps</li><li>Chatbot on your WhatsApp</li><li>Automatic booking</li><li>Hands over to you when needed</li><li>Google kept fresh every month: photos, updates and reviews</li></ul>
+      <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Chatbot + Google plan." href="#">I want this</a>
     </div>
   </div>
-  <div class="wrap"><div class="so-bot"><p><strong>Already have a website and just want it kept up to date?</strong> Maintenance for <strong>$39/month</strong>: prices, promotions, photos and WhatsApp support. Cancel anytime.</p><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in Maintenance." href="#">I want maintenance</a></div></div>
+  <div class="wrap">
+    <h3 class="avulsos-tit">Only need one piece? Standalone services</h3>
+    <div class="avulsos">
+      <div class="avulso"><h4>📍 Google Business Profile</h4><p>Your Google Maps profile set up: categories, services, photos, hours and a WhatsApp button.</p><div class="av-preco">$297 <small>one-time</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Google Business Profile setup." href="#">I want this</a></div>
+      <div class="avulso"><h4>🤖 Chatbot only</h4><p>For those who already manage their own Google profile and just want to answer instantly, 24/7.</p><div class="av-preco">$697 <small>setup + $99/month</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Chatbot only plan." href="#">I want this</a></div>
+      <div class="avulso"><h4>🛠️ Website maintenance</h4><p>Already have a website? I update prices, promotions and photos, with WhatsApp support. Cancel anytime.</p><div class="av-preco">$39 <small>/month</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in Maintenance." href="#">I want this</a></div>
+    </div>
+  </div>
   <p class="pagamento wrap">💳 Card or bank transfer · <strong>50% to start, 50% on delivery</strong> · You approve before paying the rest</p>
 </section>
 
@@ -444,9 +469,11 @@
     <details><summary>Is the free sample really free?</summary><p>Yes. I build a sample using your business's public information so you can see how it would look. If you don't like it, you pay nothing.</p></details>
     <details><summary>How long does it take?</summary><p>Once you send me the photos and information, your website is ready in a few days.</p></details>
     <details><summary>Can I change things later?</summary><p>Yes. Tweaks are included in the first month. After that, you can subscribe to maintenance or request one-off changes.</p></details>
-    <details><summary>Is there a mandatory monthly fee?</summary><p>No. The Website plan is a one-time payment. Monthly fees only apply to the chatbot plan, which needs a server running 24/7, and to maintenance, which is optional.</p></details>
+    <details><summary>Is there a mandatory monthly fee?</summary><p>No. The Website plan is a one-time payment. Monthly fees only apply to the chatbot plans, which need a server running 24/7 and include monthly care of your Google profile, and to maintenance, which is optional.</p></details>
     <details><summary>What about the domain (yourbusiness.com)?</summary><p>The domain is registered in your name and costs around $15 a year for a .com. I handle the whole setup for you.</p></details>
-    <details><summary>I already have a website. Can I get just the chatbot?</summary><p>Yes. Setup is $697 and the monthly fee is the same as the full plan, $99. The chatbot works on your WhatsApp, with or without a website.</p></details>
+    <details><summary>I already have a website. Can I get just the chatbot?</summary><p>Yes. The Chatbot + Google plan is $897 setup + $119/month and also puts your business on Google Maps. If you only want the chatbot, it's $697 setup + $99/month. It works on your WhatsApp, with or without a website.</p></details>
+    <details><summary>Does a website alone put my business on Google Maps?</summary><p>No. What shows up on the map for "near me" searches is your Google Business Profile, not your website. That's why it comes with the chatbot plans. If you only get the website, you can add it for $297.</p></details>
+    <details><summary>Is the Google profile in my name?</summary><p>Yes. The profile is yours, and I'm added only as a manager to take care of it. Verification is done by Google itself and can take a few days.</p></details>
     <details><summary>Does the chatbot replace me?</summary><p>It handles the repetitive questions and bookings. When a customer needs something different, it hands the conversation over to you.</p></details>
   </div>
 </section>

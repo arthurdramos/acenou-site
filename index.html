@@ -118,14 +118,15 @@
   @media(max-width:860px){.dores{grid-template-columns:1fr}}
 
   /* serviços */
-  .servicos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  .servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
   .card{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:32px;box-shadow:var(--sombra)}
   .card .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.6rem;margin-bottom:18px}
   .card h3{font-size:1.25rem;margin-bottom:10px}
   .card p{color:var(--cinza);margin-bottom:14px}
   .card ul{list-style:none;display:grid;gap:7px;font-size:.95rem}
   .card li::before{content:"✓";color:var(--zap-escuro);font-weight:700;margin-right:8px}
-  @media(max-width:860px){.servicos{grid-template-columns:1fr}}
+  @media(max-width:1000px){.servicos{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.servicos{grid-template-columns:1fr}}
 
   /* nichos */
   .nichos{background:#fff;border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
@@ -167,6 +168,16 @@
   .so-bot .btn{padding:12px 22px;font-size:.95rem}
   .pagamento{margin-top:28px;text-align:center;color:var(--cinza);font-size:.95rem}
   @media(max-width:860px){.precos{grid-template-columns:1fr}}
+  .preco .nota-card{font-size:.85rem;color:var(--cinza);margin:-12px 0 18px}
+  .avulsos-tit{text-align:center;font-size:1.15rem;margin-top:46px}
+  .avulsos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+  .avulso{background:var(--creme);border:1px solid var(--borda);border-radius:var(--raio);padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+  .avulso h4{font-size:1.05rem}
+  .avulso p{color:var(--cinza);font-size:.92rem;flex:1}
+  .avulso .av-preco{font-weight:800;color:var(--azul);font-size:1.25rem}
+  .avulso .av-preco small{font-weight:500;color:var(--cinza);font-size:.82rem}
+  .avulso .btn{justify-content:center;padding:10px 18px;font-size:.92rem;margin-top:6px}
+  @media(max-width:860px){.avulsos{grid-template-columns:1fr}}
 
   /* quem faz */
   .quem{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
@@ -239,7 +250,7 @@
     <div>
       <span class="tag">📍 Ipiranga, Vila Mariana e região · SP</span>
       <h1>Cliente acenou,<br><span>você atendeu.</span></h1>
-      <p>Sites e atendimento automático no WhatsApp para <strong>pet shops</strong> e <strong>clínicas de estética</strong>. Seu negócio aparece no Google e responde o cliente na hora, até quando você está ocupado.</p>
+      <p>Sites e atendimento automático no WhatsApp para <strong>pet shops</strong> e <strong>clínicas de estética</strong>. Seu negócio aparece no mapa do Google e responde o cliente na hora, até quando você está ocupado.</p>
       <div class="hero-ctas">
         <a class="btn btn-zap zap-link" data-msg="Oi! Quero ver um exemplo grátis de site para o meu negócio." href="#">
           <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.3 13H13v4.3c0 .6-.4 1-1 1s-1-.4-1-1V13H6.7c-.6 0-1-.4-1-1s.4-1 1-1H11V6.7c0-.6.4-1 1-1s1 .4 1 1V11h4.3c.6 0 1 .4 1 1s-.4 1-1 1z"/></svg>
@@ -297,6 +308,12 @@
       <h3>Site profissional</h3>
       <p>Uma página bonita e rápida, com a cara do seu negócio.</p>
       <ul><li>Serviços e preços</li><li>Fotos dos seus trabalhos</li><li>Mapa e horários</li><li>Botão de agendar no WhatsApp</li><li>Funciona perfeito no celular</li></ul>
+    </div>
+    <div class="card">
+      <div class="icone">📍</div>
+      <h3>Google Meu Negócio</h3>
+      <p>Seu negócio no mapa do Google quando o cliente busca "perto de mim".</p>
+      <ul><li>Perfil completo e verificado</li><li>Serviços, preços e horários</li><li>Fotos do seu trabalho</li><li>Botão de WhatsApp</li><li>Avaliações respondidas (planos mensais)</li></ul>
     </div>
     <div class="card">
       <div class="icone">🤖</div>
@@ -366,36 +383,44 @@
   <div class="wrap precos">
     <div class="preco">
       <h3>Site</h3>
-      <p class="desc">Para aparecer no Google e passar confiança.</p>
+      <p class="desc">Seu endereço profissional na internet, para passar confiança.</p>
       <span class="a-partir">a partir de</span>
       <div class="valor">R$297</div>
       <span class="a-partir">pagamento único</span>
       <ul><li>Site de uma página</li><li>Serviços, fotos, mapa e horários</li><li>Botão de WhatsApp</li><li>Otimizado para celular</li><li>Ajustes no 1º mês inclusos</li></ul>
+      <p class="nota-card">📍 Para aparecer no mapa do Google, some o Google Meu Negócio (R$197).</p>
       <a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse no plano Site." href="#">Quero esse</a>
     </div>
     <div class="preco destaque">
       <span class="selo">⭐ Mais completo</span>
-      <h3>Site + Chatbot</h3>
-      <p class="desc">Para aparecer e atender na hora, 24h.</p>
+      <h3>Site + Chatbot + Google</h3>
+      <p class="desc">Para aparecer no mapa do Google e atender na hora, 24h.</p>
       <span class="a-partir">a partir de</span>
       <div class="valor">R$697</div>
       <span class="a-partir">de instalação</span>
-      <div class="mais">+ R$149<small style="font-weight:500;color:var(--cinza)">/mês</small></div>
-      <ul><li>Tudo do plano Site</li><li>Chatbot no seu WhatsApp</li><li>Responde preços e horários</li><li>Agendamento automático</li><li>Manutenção inclusa</li></ul>
-      <a class="btn btn-zap zap-link" data-msg="Oi! Tenho interesse no plano Site + Chatbot." href="#" style="justify-content:center">Quero esse</a>
+      <div class="mais">+ R$179<small style="font-weight:500;color:var(--cinza)">/mês</small></div>
+      <ul><li>Site de uma página</li><li>Seu negócio no mapa do Google</li><li>Chatbot no seu WhatsApp</li><li>Agendamento automático</li><li>Google atualizado todo mês: fotos, novidades e avaliações</li><li>Manutenção do site inclusa</li></ul>
+      <a class="btn btn-zap zap-link" data-msg="Oi! Tenho interesse no plano Site + Chatbot + Google." href="#" style="justify-content:center">Quero esse</a>
     </div>
     <div class="preco">
-      <h3>Só o Chatbot</h3>
-      <p class="desc">Para quem já tem site e quer atender na hora, 24h.</p>
+      <h3>Chatbot + Google</h3>
+      <p class="desc">Para quem vive do Instagram: aparece no mapa e atende na hora.</p>
       <span class="a-partir">a partir de</span>
-      <div class="valor">R$497</div>
+      <div class="valor">R$597</div>
       <span class="a-partir">de instalação</span>
-      <div class="mais">+ R$149<small style="font-weight:500;color:var(--cinza)">/mês</small></div>
-      <ul><li>Chatbot no seu WhatsApp</li><li>Responde preços e horários</li><li>Agendamento automático</li><li>Passa pra você quando precisa</li><li>Funciona com ou sem site</li></ul>
-      <a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse no plano Só o Chatbot." href="#">Quero esse</a>
+      <div class="mais">+ R$179<small style="font-weight:500;color:var(--cinza)">/mês</small></div>
+      <ul><li>Seu negócio no mapa do Google</li><li>Chatbot no seu WhatsApp</li><li>Agendamento automático</li><li>Passa pra você quando precisa</li><li>Google atualizado todo mês: fotos, novidades e avaliações</li></ul>
+      <a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse no plano Chatbot + Google." href="#">Quero esse</a>
     </div>
   </div>
-  <div class="wrap"><div class="so-bot"><p><strong>Já tem site e só quer mantê-lo atualizado?</strong> Manutenção por <strong>R$49/mês</strong>: preços, promoções, fotos e suporte no WhatsApp. Cancele quando quiser.</p><a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse na Manutenção." href="#">Quero a manutenção</a></div></div>
+  <div class="wrap">
+    <h3 class="avulsos-tit">Precisa só de uma parte? Serviços avulsos</h3>
+    <div class="avulsos">
+      <div class="avulso"><h4>📍 Google Meu Negócio</h4><p>Perfil no mapa do Google configurado: categorias, serviços, fotos, horários e botão de WhatsApp.</p><div class="av-preco">R$197 <small>pagamento único</small></div><a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse no Google Meu Negócio." href="#">Quero esse</a></div>
+      <div class="avulso"><h4>🤖 Só o Chatbot</h4><p>Para quem já cuida do próprio Google e só quer atender na hora, 24h.</p><div class="av-preco">R$497 <small>de instalação + R$149/mês</small></div><a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse em Só o Chatbot." href="#">Quero esse</a></div>
+      <div class="avulso"><h4>🛠️ Manutenção do site</h4><p>Já tem site? Atualizo preços, promoções e fotos, com suporte no WhatsApp. Cancele quando quiser.</p><div class="av-preco">R$49 <small>/mês</small></div><a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse na Manutenção." href="#">Quero esse</a></div>
+    </div>
+  </div>
   <p class="pagamento wrap">💳 Pix ou cartão · <strong>50% para começar, 50% na entrega</strong> · Você aprova antes de pagar o restante</p>
 </section>
 
@@ -447,9 +472,11 @@
     <details><summary>O exemplo grátis é grátis mesmo?</summary><p>Sim. Eu monto um exemplo com as informações públicas do seu negócio pra você ver como ficaria. Se não gostar, não paga nada.</p></details>
     <details><summary>Em quanto tempo o site fica pronto?</summary><p>Depois que você me manda as fotos e informações, o site fica pronto em poucos dias.</p></details>
     <details><summary>Posso mudar coisas depois?</summary><p>Pode. No primeiro mês os ajustes já estão inclusos. Depois, você pode assinar a manutenção ou pedir alterações avulsas.</p></details>
-    <details><summary>O site tem mensalidade obrigatória?</summary><p>Não. O plano Site é pagamento único. A mensalidade só existe no plano com chatbot, que precisa de servidor rodando 24h, e na manutenção, que é opcional.</p></details>
+    <details><summary>O site tem mensalidade obrigatória?</summary><p>Não. O plano Site é pagamento único. A mensalidade só existe nos planos com chatbot, que precisa de servidor rodando 24h e inclui o cuidado mensal do seu Google, e na manutenção, que é opcional.</p></details>
     <details><summary>E o domínio (seunegocio.com.br)?</summary><p>O domínio fica no seu nome e custa cerca de R$40 por ano. Eu cuido de toda a configuração pra você.</p></details>
-    <details><summary>Já tenho site, posso contratar só o chatbot?</summary><p>Pode. A instalação custa R$497 e a mensalidade é a mesma do plano completo, R$149. O chatbot funciona no seu WhatsApp, com ou sem site.</p></details>
+    <details><summary>Já tenho site, posso contratar só o chatbot?</summary><p>Pode. O plano Chatbot + Google custa R$597 de instalação + R$179/mês e ainda coloca seu negócio no mapa do Google. Se quiser só o chatbot, são R$497 de instalação + R$149/mês. Funciona no seu WhatsApp, com ou sem site.</p></details>
+    <details><summary>O site sozinho coloca meu negócio no mapa do Google?</summary><p>Não. Quem aparece no mapa, naquela busca "perto de mim", é o perfil do Google Meu Negócio, não o site. Por isso ele já vem nos planos com chatbot. Quem fica só com o site pode adicionar por R$197.</p></details>
+    <details><summary>O perfil do Google fica no meu nome?</summary><p>Fica. O perfil é seu, e eu entro só como administrador para cuidar dele. A verificação é feita pelo próprio Google e pode levar alguns dias.</p></details>
     <details><summary>O chatbot substitui meu atendimento?</summary><p>Ele resolve as perguntas repetidas e os agendamentos. Quando o cliente precisa de algo diferente, ele passa a conversa pra você.</p></details>
   </div>
 </section>
