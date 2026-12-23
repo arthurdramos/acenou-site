@@ -1,0 +1,13 @@
+# Site da Acenou (acenou.com.br)
+
+Site estático de uma página, em português (`index.html`) e inglês (`en/index.html`), mais `privacidade.html`. Publicado pelo Netlify a cada push na branch `main` do repositório privado `arthurdramos/acenou-site`.
+
+## Regras fixas
+- **Logo não muda:** emoji 👋 animado + "Acen" + "ou" em laranja (#FF6B3D), fonte Poppins 800. Favicon é o 👋.
+- **Rodapé:** "Acenou · Arthur Ramos · CNPJ 49.004.678/0001-31". Nunca o nome completo do titular.
+- **Nada vai para o ar sem aprovação:** push = site no ar. Mostre prévia ou print e espere o "pode".
+- **Mudança grande (visual, estrutura, seção nova):** primeiro um plano curto para aprovação, depois o código.
+- **Visual:** sem degradês, sem animação de rolagem. A estrutura e os textos atuais foram aprovados; não reescreva sem pedido.
+- **Duas línguas:** toda mudança de texto ou estrutura vale para `index.html` e `en/index.html`. Preços: Brasil R$297 site · R$497 + R$149/mês só chatbot · R$697 + R$149/mês site + chatbot · R$49/mês manutenção. Inglês em dólar: $497 · $697 + $99/mês · $997 + $99/mês · $39/mês.
+- **WhatsApp da Acenou:** 5511994111001 (constante `WHATSAPP` no topo do HTML).
+- Prometa só o que existe: nada de depoimentos, números ou clientes inventados.

@@ -81,9 +81,16 @@
   @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:40px}}
 
   /* celular */
-  .celular{width:300px;margin:0 auto;background:var(--azul);border-radius:40px;padding:12px;box-shadow:0 30px 60px rgba(27,42,65,.25);transform:rotate(2deg)}
-  .tela{background:#ECE5DD;border-radius:30px;overflow:hidden;height:540px;display:flex;flex-direction:column}
-  .tela-topo{background:#075E54;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;font-size:.9rem}
+  .palco{position:relative;display:flex;justify-content:center;padding:10px 0}
+  .palco::before{content:"";position:absolute;width:min(440px,94%);aspect-ratio:1;border-radius:50%;background:var(--laranja);top:50%;left:50%;transform:translate(-50%,-50%)}
+  .celular{position:relative;width:min(320px,84vw);background:#111;border-radius:46px;padding:11px;box-shadow:0 30px 60px -18px rgba(27,42,65,.45),inset 0 0 0 2px #2b2b2e}
+  .celular::before{content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:999px;background:#111;z-index:3}
+  .tela{background:#ECE5DD;border-radius:36px;overflow:hidden;height:570px;display:flex;flex-direction:column}
+  .tela-topo{background:#075E54;color:#fff;padding:48px 16px 12px;display:flex;align-items:center;gap:10px;font-size:.9rem}
+  .aviso{position:absolute;right:max(0px,calc(50% - 260px));top:330px;background:#fff;color:var(--azul);border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 16px 36px -10px rgba(27,42,65,.35);font-size:.84rem;line-height:1.3;max-width:220px;z-index:4}
+  .aviso b{display:block;font-size:.88rem}
+  .aviso .ok{width:34px;height:34px;border-radius:50%;background:#E3F7EA;color:var(--zap-escuro);display:grid;place-items:center;flex:none;font-weight:800}
+  @media(max-width:520px){.aviso{right:0;max-width:190px}}
   .avatar{width:36px;height:36px;border-radius:50%;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.1rem}
   .tela-topo small{display:block;opacity:.8;font-size:.72rem}
   .chat{flex:1;padding:14px 12px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;font-size:.86rem}
@@ -154,12 +161,16 @@
   .preco ul{list-style:none;display:grid;gap:8px;margin:22px 0 26px;font-size:.95rem;flex:1}
   .preco li::before{content:"✓";color:var(--zap-escuro);font-weight:700;margin-right:8px}
   .preco .btn{justify-content:center}
+  .so-bot{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;margin-top:26px;background:var(--creme);border:1px solid var(--borda);border-radius:var(--raio);padding:22px 28px}
+  .so-bot p{font-size:1.02rem;color:var(--cinza)}
+  .so-bot strong{color:var(--azul)}
+  .so-bot .btn{padding:12px 22px;font-size:.95rem}
   .pagamento{margin-top:28px;text-align:center;color:var(--cinza);font-size:.95rem}
   @media(max-width:860px){.precos{grid-template-columns:1fr}}
 
   /* quem faz */
   .quem{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
-  .foto{aspect-ratio:1;border-radius:28px;background:linear-gradient(135deg,var(--laranja-claro),#fff);border:2px dashed #f3b9a3;display:grid;place-items:center;text-align:center;color:var(--laranja-escuro);font-weight:600;padding:20px}
+  .foto{aspect-ratio:1;border-radius:28px;background:var(--laranja-claro);border:2px dashed #f3b9a3;display:grid;place-items:center;text-align:center;color:var(--laranja-escuro);font-weight:600;padding:20px}
   .foto span{font-size:4rem;display:block}
   .quem p{color:var(--cinza);margin-bottom:14px;font-size:1.05rem}
   .quem .assinatura{font-family:Poppins;font-weight:700;color:var(--azul);font-size:1.15rem}
@@ -178,7 +189,7 @@
   details p{color:var(--cinza);margin-top:10px}
 
   /* cta final */
-  .cta-final{background:linear-gradient(135deg,var(--laranja),#FF8A5B);color:#fff;text-align:center;border-radius:32px;padding:64px 28px;margin:0 20px}
+  .cta-final{background:var(--laranja);color:#fff;text-align:center;border-radius:32px;padding:64px 28px;margin:0 20px}
   .cta-final h2{color:#fff}
   .cta-final p{opacity:.95;font-size:1.1rem;max-width:560px;margin:0 auto 30px}
   .cta-final .btn-zap{background:#fff;color:var(--zap-escuro);box-shadow:0 10px 24px rgba(0,0,0,.15)}
@@ -238,6 +249,7 @@
 
     <!-- celular com demonstração -->
     <div id="demo">
+      <div class="palco">
       <div class="celular">
         <div class="tela">
           <div class="tela-topo">
@@ -248,7 +260,9 @@
           <div class="opcoes" id="opcoes"></div>
         </div>
       </div>
-      <p class="center" style="margin-top:18px;font-size:.88rem;color:var(--cinza)">👆 Try it: this is how the chatbot serves your customers</p>
+      <div class="aviso"><span class="ok">✓</span><span><b>New booking</b>Bath · tomorrow, 9 am</span></div>
+      </div>
+      <p class="center" style="margin-top:22px;font-size:.88rem;color:var(--cinza)">👆 Try it: this is how the chatbot serves your customers</p>
     </div>
   </div>
 </section>
@@ -377,6 +391,7 @@
       <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in Maintenance." href="#">I want this</a>
     </div>
   </div>
+  <div class="wrap"><div class="so-bot"><p><strong>Already have a website?</strong> Get just the chatbot: <strong>$697</strong> setup + <strong>$99/month</strong>.</p><a class="btn btn-zap zap-link" data-msg="Hi! I already have a website and I just want the chatbot." href="#">I just want the chatbot</a></div></div>
   <p class="pagamento wrap">💳 Card or bank transfer · <strong>50% to start, 50% on delivery</strong> · You approve before paying the rest</p>
 </section>
 
@@ -430,6 +445,7 @@
     <details><summary>Can I change things later?</summary><p>Yes. Tweaks are included in the first month. After that, you can subscribe to maintenance or request one-off changes.</p></details>
     <details><summary>Is there a mandatory monthly fee?</summary><p>No. The Website plan is a one-time payment. Monthly fees only apply to the chatbot plan, which needs a server running 24/7, and to maintenance, which is optional.</p></details>
     <details><summary>What about the domain (yourbusiness.com)?</summary><p>The domain is registered in your name and costs around $15 a year for a .com. I handle the whole setup for you.</p></details>
+    <details><summary>I already have a website. Can I get just the chatbot?</summary><p>Yes. Setup is $697 and the monthly fee is the same as the full plan, $99. The chatbot works on your WhatsApp, with or without a website.</p></details>
     <details><summary>Does the chatbot replace me?</summary><p>It handles the repetitive questions and bookings. When a customer needs something different, it hands the conversation over to you.</p></details>
   </div>
 </section>
