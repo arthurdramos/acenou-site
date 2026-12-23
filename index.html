@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="facebook-domain-verification" content="7eawcua9rgnftcii9601xcxkyi4mnu">
+<title>Acenou · Sites e atendimento no WhatsApp para pet shops e clínicas de estética</title>
+<meta name="description" content="Cliente acenou, você atendeu. Sites e chatbots de WhatsApp para pet shops e clínicas de estética no Ipiranga, Vila Mariana e região de São Paulo.">
+<meta property="og:title" content="Acenou · Cliente acenou, você atendeu.">
+<meta property="og:description" content="Sites e atendimento automático no WhatsApp para pet shops e clínicas de estética.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://acenou.com.br">
+<link rel="alternate" hreflang="pt-BR" href="https://acenou.com.br/">
+<link rel="alternate" hreflang="en" href="https://acenou.com.br/en/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --laranja:#FF6B3D;
+    --laranja-escuro:#E5532A;
+    --laranja-claro:#FFE6DC;
+    --azul:#1B2A41;
+    --azul-2:#2C3E5C;
+    --creme:#FFF8F1;
+    --cinza:#5B6577;
+    --borda:#EDE3D9;
+    --zap:#25D366;
+    --zap-escuro:#1DA851;
+    --raio:18px;
+    --sombra:0 10px 30px rgba(27,42,65,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--azul);background:var(--creme);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.logo{font-family:Poppins,system-ui,sans-serif;line-height:1.15}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  section{padding:88px 0}
+  .tag{display:inline-block;background:var(--laranja-claro);color:var(--laranja-escuro);font-weight:600;font-size:.85rem;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+  h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px}
+  .sub{color:var(--cinza);font-size:1.08rem;max-width:640px}
+  .center{text-align:center}
+  .center .sub{margin:0 auto}
+
+  /* botões */
+  .btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:15px 26px;border-radius:999px;transition:.2s;font-size:1rem;cursor:pointer;border:none}
+  .btn-zap{background:var(--zap);color:#fff;box-shadow:0 8px 20px rgba(37,211,102,.35)}
+  .btn-zap:hover{background:var(--zap-escuro);transform:translateY(-2px)}
+  .btn-linha{border:2px solid var(--azul);color:var(--azul)}
+  .btn-linha:hover{background:var(--azul);color:#fff}
+  .btn svg{width:20px;height:20px;fill:currentColor}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,248,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--borda)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo{font-size:1.55rem;font-weight:800;display:flex;align-items:center;gap:8px}
+  .logo .mao{display:inline-block;animation:acenar 2.4s ease-in-out infinite;transform-origin:70% 80%}
+  .logo b{color:var(--laranja)}
+  @keyframes acenar{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}}
+  .menu{display:flex;gap:28px;font-weight:500;font-size:.95rem}
+  .menu a:hover{color:var(--laranja)}
+  .nav .btn{padding:10px 18px;font-size:.9rem}
+  @media(max-width:860px){.menu{display:none}}
+  .nav-dir{display:flex;align-items:center;gap:12px}
+  .lang{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:.85rem;padding:7px 12px;border:1px solid var(--borda);border-radius:999px;background:#fff;transition:.2s}
+  .lang:hover{border-color:var(--laranja);color:var(--laranja-escuro)}
+  .lang svg{width:21px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+  @media(max-width:520px){.nav .btn .txt{display:none}.nav .btn{padding:10px 12px}}
+
+  /* hero */
+  .hero{padding:72px 0 88px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:800;margin-bottom:20px}
+  .hero h1 span{color:var(--laranja)}
+  .hero p{font-size:1.15rem;color:var(--cinza);margin-bottom:32px;max-width:540px}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-obs{margin-top:18px;font-size:.9rem;color:var(--cinza)}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:40px}}
+
+  /* celular */
+  .celular{width:300px;margin:0 auto;background:var(--azul);border-radius:40px;padding:12px;box-shadow:0 30px 60px rgba(27,42,65,.25);transform:rotate(2deg)}
+  .tela{background:#ECE5DD;border-radius:30px;overflow:hidden;height:540px;display:flex;flex-direction:column}
+  .tela-topo{background:#075E54;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;font-size:.9rem}
+  .avatar{width:36px;height:36px;border-radius:50%;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.1rem}
+  .tela-topo small{display:block;opacity:.8;font-size:.72rem}
+  .chat{flex:1;padding:14px 12px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;font-size:.86rem}
+  .msg{max-width:82%;padding:8px 12px;border-radius:12px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.08);animation:entra .35s ease both}
+  .msg.cli{background:#DCF8C6;align-self:flex-end;border-top-right-radius:4px}
+  .msg.bot{background:#fff;align-self:flex-start;border-top-left-radius:4px}
+  .msg .hora{display:block;text-align:right;font-size:.65rem;color:#8a8a8a;margin-top:2px}
+  @keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .opcoes{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;background:#F6F1EB;border-top:1px solid #e2dbd2}
+  .opcoes button{font:inherit;font-size:.78rem;background:#fff;border:1px solid #cfe9d9;color:#075E54;padding:7px 11px;border-radius:999px;cursor:pointer;font-weight:600}
+  .opcoes button:hover{background:#E7F8EE}
+  .digitando{align-self:flex-start;background:#fff;padding:10px 14px;border-radius:12px;display:flex;gap:4px}
+  .digitando i{width:6px;height:6px;border-radius:50%;background:#aaa;animation:pula 1s infinite}
+  .digitando i:nth-child(2){animation-delay:.15s}.digitando i:nth-child(3){animation-delay:.3s}
+  @keyframes pula{0%,60%,100%{transform:none}30%{transform:translateY(-4px)}}
+
+  /* problema */
+  .problema{background:var(--azul);color:#fff}
+  .problema .sub{color:#C5CEDD}
+  .dores{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  .dor{background:var(--azul-2);border-radius:var(--raio);padding:28px}
+  .dor .emoji{font-size:2rem;margin-bottom:12px}
+  .dor h3{font-size:1.15rem;margin-bottom:8px}
+  .dor p{color:#C5CEDD;font-size:.97rem}
+  @media(max-width:860px){.dores{grid-template-columns:1fr}}
+
+  /* serviços */
+  .servicos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  .card{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:32px;box-shadow:var(--sombra)}
+  .card .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.6rem;margin-bottom:18px}
+  .card h3{font-size:1.25rem;margin-bottom:10px}
+  .card p{color:var(--cinza);margin-bottom:14px}
+  .card ul{list-style:none;display:grid;gap:7px;font-size:.95rem}
+  .card li::before{content:"✓";color:var(--zap-escuro);font-weight:700;margin-right:8px}
+  @media(max-width:860px){.servicos{grid-template-columns:1fr}}
+
+  /* nichos */
+  .nichos{background:#fff;border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
+  .nicho-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  .nicho{border-radius:var(--raio);padding:34px;background:var(--creme);border:1px solid var(--borda)}
+  .nicho h3{font-size:1.4rem;margin:10px 0}
+  .nicho p{color:var(--cinza)}
+  .nicho .exemplos{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+  .nicho .exemplos span{background:#fff;border:1px solid var(--borda);padding:6px 12px;border-radius:999px;font-size:.85rem}
+  .outros{text-align:center;margin-top:26px;color:var(--cinza)}
+  @media(max-width:860px){.nicho-grid{grid-template-columns:1fr}}
+
+  /* passos */
+  .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px;counter-reset:p}
+  .passo{position:relative;padding:28px 22px;background:#fff;border-radius:var(--raio);border:1px solid var(--borda)}
+  .passo::before{counter-increment:p;content:counter(p);font-family:Poppins;font-weight:800;font-size:1.1rem;width:40px;height:40px;border-radius:50%;background:var(--laranja);color:#fff;display:grid;place-items:center;margin-bottom:16px}
+  .passo h3{font-size:1.08rem;margin-bottom:6px}
+  .passo p{color:var(--cinza);font-size:.95rem}
+  @media(max-width:860px){.passos{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.passos{grid-template-columns:1fr}}
+
+  /* preços */
+  .precos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;align-items:stretch}
+  .preco{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:34px 28px;display:flex;flex-direction:column}
+  .preco.destaque{border:2px solid var(--laranja);box-shadow:0 20px 40px rgba(255,107,61,.18);position:relative}
+  .preco.destaque .selo{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--laranja);color:#fff;font-size:.78rem;font-weight:700;padding:5px 14px;border-radius:999px;white-space:nowrap}
+  .preco h3{font-size:1.25rem}
+  .preco .desc{color:var(--cinza);font-size:.93rem;margin:6px 0 18px}
+  .valor{font-family:Poppins;font-weight:800;font-size:2.4rem;line-height:1}
+  .valor small{font-size:.9rem;font-weight:500;color:var(--cinza)}
+  .a-partir{font-size:.8rem;color:var(--cinza);font-weight:500}
+  .mais{font-size:.95rem;color:var(--azul);font-weight:600;margin-top:6px}
+  .preco ul{list-style:none;display:grid;gap:8px;margin:22px 0 26px;font-size:.95rem;flex:1}
+  .preco li::before{content:"✓";color:var(--zap-escuro);font-weight:700;margin-right:8px}
+  .preco .btn{justify-content:center}
+  .pagamento{margin-top:28px;text-align:center;color:var(--cinza);font-size:.95rem}
+  @media(max-width:860px){.precos{grid-template-columns:1fr}}
+
+  /* quem faz */
+  .quem{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+  .foto{aspect-ratio:1;border-radius:28px;background:linear-gradient(135deg,var(--laranja-claro),#fff);border:2px dashed #f3b9a3;display:grid;place-items:center;text-align:center;color:var(--laranja-escuro);font-weight:600;padding:20px}
+  .foto span{font-size:4rem;display:block}
+  .quem p{color:var(--cinza);margin-bottom:14px;font-size:1.05rem}
+  .quem .assinatura{font-family:Poppins;font-weight:700;color:var(--azul);font-size:1.15rem}
+  .foto-wrap{position:relative;max-width:380px}
+  .foto-wrap::before{content:"";position:absolute;inset:16px -16px -16px 16px;background:var(--laranja);border-radius:28px;z-index:0}
+  .foto-img{position:relative;z-index:1;width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:var(--sombra)}
+  .foto-aceno{position:absolute;z-index:2;top:-18px;right:-10px;font-size:2.6rem;background:#fff;width:68px;height:68px;border-radius:50%;display:grid;place-items:center;box-shadow:var(--sombra);animation:acenar 2.4s ease-in-out infinite;transform-origin:70% 80%}
+  @media(max-width:860px){.quem{grid-template-columns:1fr}.foto-wrap{max-width:300px;margin:0 auto 20px}}
+
+  /* faq */
+  .faq{max-width:780px;margin:44px auto 0;display:grid;gap:12px}
+  details{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:18px 22px}
+  summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  summary::after{content:"+";color:var(--laranja);font-size:1.4rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--cinza);margin-top:10px}
+
+  /* cta final */
+  .cta-final{background:linear-gradient(135deg,var(--laranja),#FF8A5B);color:#fff;text-align:center;border-radius:32px;padding:64px 28px;margin:0 20px}
+  .cta-final h2{color:#fff}
+  .cta-final p{opacity:.95;font-size:1.1rem;max-width:560px;margin:0 auto 30px}
+  .cta-final .btn-zap{background:#fff;color:var(--zap-escuro);box-shadow:0 10px 24px rgba(0,0,0,.15)}
+
+  footer{padding:48px 0 90px;color:var(--cinza);font-size:.9rem}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .foot .logo{font-size:1.25rem;color:var(--azul)}
+
+  /* botão flutuante */
+  .zap-flutuante{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:var(--zap);display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.45);z-index:60;transition:.2s}
+  .zap-flutuante:hover{transform:scale(1.08)}
+  .zap-flutuante svg{width:32px;height:32px;fill:#fff}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     CONFIGURAÇÃO: troque o número abaixo quando tiver o chip
+     Formato: 55 + DDD + número, só dígitos. Ex: 5511987654321
+     ============================================================ -->
+<script>const WHATSAPP = "5511994111001";</script>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="mao">👋</span><span>Acen<b>ou</b></span></a>
+    <nav class="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#demo">Demonstração</a>
+      <a href="#como">Como funciona</a>
+      <a href="#precos">Preços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#quem">Quem faz</a>
+    </nav>
+    <div class="nav-dir">
+    <a class="lang" href="/en/" hreflang="en" lang="en" title="English version"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#B22234"/><path d="M0 4.6h60M0 10.8h60M0 16.9h60M0 23.1h60M0 29.2h60M0 35.4h60" stroke="#fff" stroke-width="3.08"/><rect width="26" height="21.5" fill="#3C3B6E"/></svg>EN</a>
+    <a class="btn btn-zap zap-link" data-msg="Oi! Vim pelo site da Acenou e quero saber mais." href="#">
+      <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.8-5.3 11.8-11.9 0-3.2-1.2-6.2-3.3-8.3z"/></svg>
+      <span class="txt">Falar no WhatsApp</span>
+    </a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">📍 Ipiranga, Vila Mariana e região · SP</span>
+      <h1>Cliente acenou,<br><span>você atendeu.</span></h1>
+      <p>Sites e atendimento automático no WhatsApp para <strong>pet shops</strong> e <strong>clínicas de estética</strong>. Seu negócio aparece no Google e responde o cliente na hora, até quando você está ocupado.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-zap zap-link" data-msg="Oi! Quero ver um exemplo grátis de site para o meu negócio." href="#">
+          <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.3 13H13v4.3c0 .6-.4 1-1 1s-1-.4-1-1V13H6.7c-.6 0-1-.4-1-1s.4-1 1-1H11V6.7c0-.6.4-1 1-1s1 .4 1 1V11h4.3c.6 0 1 .4 1 1s-.4 1-1 1z"/></svg>
+          Quero um exemplo grátis
+        </a>
+        <a class="btn btn-linha" href="#precos">Ver preços</a>
+      </div>
+      <p class="hero-obs">✨ Eu monto um exemplo do site com a cara do seu negócio. Você só paga se gostar.</p>
+    </div>
+
+    <!-- celular com demonstração -->
+    <div id="demo">
+      <div class="celular">
+        <div class="tela">
+          <div class="tela-topo">
+            <div class="avatar">🐶</div>
+            <div><strong>Pet Shop Exemplo</strong><small>online · responde na hora</small></div>
+          </div>
+          <div class="chat" id="chat"></div>
+          <div class="opcoes" id="opcoes"></div>
+        </div>
+      </div>
+      <p class="center" style="margin-top:18px;font-size:.88rem;color:var(--cinza)">👆 Teste: é assim que o chatbot atende seus clientes</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="problema">
+  <div class="wrap">
+    <span class="tag">O problema</span>
+    <h2>Seu cliente procura no Google…<br>e encontra o concorrente.</h2>
+    <p class="sub">Quem só tem Instagram perde cliente todo dia, e nem fica sabendo.</p>
+    <div class="dores">
+      <div class="dor"><div class="emoji">🔎</div><h3>Não aparece no Google</h3><p>A pessoa busca "banho e tosa perto de mim" e seu negócio não está lá. Quem aparece leva o cliente.</p></div>
+      <div class="dor"><div class="emoji">⏰</div><h3>Mensagem sem resposta</h3><p>Você está atendendo, o cliente pergunta o preço no WhatsApp, espera 2 horas… e fecha com outro.</p></div>
+      <div class="dor"><div class="emoji">🔁</div><h3>As mesmas perguntas</h3><p>"Quanto custa?", "Tem horário hoje?", "Onde fica?". Você responde isso dezenas de vezes por semana.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="wrap center">
+    <span class="tag">O que eu faço</span>
+    <h2>Tudo pra você ser encontrado e atender rápido</h2>
+    <p class="sub">Sem complicação técnica: eu cuido de tudo e você só aprova.</p>
+  </div>
+  <div class="wrap servicos">
+    <div class="card">
+      <div class="icone">🌐</div>
+      <h3>Site profissional</h3>
+      <p>Uma página bonita e rápida, com a cara do seu negócio.</p>
+      <ul><li>Serviços e preços</li><li>Fotos dos seus trabalhos</li><li>Mapa e horários</li><li>Botão de agendar no WhatsApp</li><li>Funciona perfeito no celular</li></ul>
+    </div>
+    <div class="card">
+      <div class="icone">🤖</div>
+      <h3>Chatbot no WhatsApp</h3>
+      <p>Um assistente que responde seus clientes na hora, 24 horas por dia.</p>
+      <ul><li>Responde preços e horários</li><li>Agenda atendimentos</li><li>Manda lembretes</li><li>Passa pra você quando precisa</li><li>Fala do jeito do seu negócio</li></ul>
+    </div>
+    <div class="card">
+      <div class="icone">🛠️</div>
+      <h3>Manutenção</h3>
+      <p>Mudou o preço? Tem promoção nova? É só me mandar uma mensagem.</p>
+      <ul><li>Atualizo preços e serviços</li><li>Coloco promoções no ar</li><li>Troco fotos</li><li>Suporte pelo WhatsApp</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- NICHOS -->
+<section class="nichos">
+  <div class="wrap center">
+    <span class="tag">Para quem</span>
+    <h2>Feito pra quem vive de cliente novo</h2>
+  </div>
+  <div class="wrap nicho-grid">
+    <div class="nicho">
+      <div style="font-size:2.4rem">🐾</div>
+      <h3>Pet shops e banho &amp; tosa</h3>
+      <p>Agenda cheia, tutor perguntando preço de banho toda hora, lembrete de vacina… O chatbot resolve isso enquanto você cuida dos bichinhos.</p>
+      <div class="exemplos"><span>Agendamento de banho</span><span>Tabela por porte</span><span>Taxi dog</span><span>Lembretes</span></div>
+    </div>
+    <div class="nicho">
+      <div style="font-size:2.4rem">💆‍♀️</div>
+      <h3>Clínicas de estética</h3>
+      <p>Cliente quer ver resultado, saber preço e marcar avaliação. Um site bonito passa confiança, e o chatbot responde na hora, sem você parar o procedimento.</p>
+      <div class="exemplos"><span>Avaliação gratuita</span><span>Pacotes</span><span>Antes e depois</span><span>Confirmação de horário</span></div>
+    </div>
+    <div class="nicho">
+      <div style="font-size:2.4rem">🏗️</div>
+      <h3>Construção e engenharia</h3>
+      <p>Cliente quer ver obra pronta antes de pedir orçamento. Um site com portfólio passa credibilidade, e o chatbot já coleta as informações do serviço enquanto você está no canteiro.</p>
+      <div class="exemplos"><span>Portfólio de obras</span><span>Pedido de orçamento</span><span>Reformas</span><span>Pisos e pintura</span></div>
+    </div>
+  </div>
+  <p class="outros wrap">Tem outro tipo de negócio? <a class="zap-link" data-msg="Oi! Tenho um negócio de outro ramo, vocês atendem?" href="#" style="color:var(--laranja-escuro);font-weight:600">Me chama que a gente conversa →</a></p>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como">
+  <div class="wrap center">
+    <span class="tag">Como funciona</span>
+    <h2>Do "oi" ao site no ar, sem dor de cabeça</h2>
+  </div>
+  <div class="wrap passos">
+    <div class="passo"><h3>Você me chama</h3><p>Pelo WhatsApp. Me conta do seu negócio ou só me manda seu Instagram.</p></div>
+    <div class="passo"><h3>Exemplo grátis</h3><p>Eu monto um exemplo do site com a cara do seu negócio. Sem compromisso.</p></div>
+    <div class="passo"><h3>Gostou? Fechou.</h3><p>Você paga metade para começar e eu finalizo com suas fotos e informações.</p></div>
+    <div class="passo"><h3>No ar!</h3><p>Você aprova, paga o restante e seu site (e chatbot) começa a trabalhar.</p></div>
+  </div>
+</section>
+
+<!-- PREÇOS -->
+<section id="precos" style="background:#fff;border-top:1px solid var(--borda)">
+  <div class="wrap center">
+    <span class="tag">Preços</span>
+    <h2>Preço justo, sem surpresa</h2>
+    <p class="sub">Sem fidelidade. Sem taxa escondida.</p>
+  </div>
+  <div class="wrap precos">
+    <div class="preco">
+      <h3>Site</h3>
+      <p class="desc">Para aparecer no Google e passar confiança.</p>
+      <span class="a-partir">a partir de</span>
+      <div class="valor">R$297</div>
+      <span class="a-partir">pagamento único</span>
+      <ul><li>Site de uma página</li><li>Serviços, fotos, mapa e horários</li><li>Botão de WhatsApp</li><li>Otimizado para celular</li><li>Ajustes no 1º mês inclusos</li></ul>
+      <a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse no plano Site." href="#">Quero esse</a>
+    </div>
+    <div class="preco destaque">
+      <span class="selo">⭐ Mais completo</span>
+      <h3>Site + Chatbot</h3>
+      <p class="desc">Para aparecer e atender na hora, 24h.</p>
+      <span class="a-partir">a partir de</span>
+      <div class="valor">R$697</div>
+      <span class="a-partir">de instalação</span>
+      <div class="mais">+ R$149<small style="font-weight:500;color:var(--cinza)">/mês</small></div>
+      <ul><li>Tudo do plano Site</li><li>Chatbot no seu WhatsApp</li><li>Responde preços e horários</li><li>Agendamento automático</li><li>Manutenção inclusa</li></ul>
+      <a class="btn btn-zap zap-link" data-msg="Oi! Tenho interesse no plano Site + Chatbot." href="#" style="justify-content:center">Quero esse</a>
+    </div>
+    <div class="preco">
+      <h3>Manutenção</h3>
+      <p class="desc">Para quem já tem site e quer mantê-lo atualizado.</p>
+      <span class="a-partir">&nbsp;</span>
+      <div class="valor">R$49<small>/mês</small></div>
+      <span class="a-partir">cancele quando quiser</span>
+      <ul><li>Atualização de preços</li><li>Promoções e novidades</li><li>Troca de fotos</li><li>Suporte no WhatsApp</li></ul>
+      <a class="btn btn-linha zap-link" data-msg="Oi! Tenho interesse na Manutenção." href="#">Quero esse</a>
+    </div>
+  </div>
+  <p class="pagamento wrap">💳 Pix ou cartão · <strong>50% para começar, 50% na entrega</strong> · Você aprova antes de pagar o restante</p>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos">
+  <div class="wrap center">
+    <span class="tag">Projetos</span>
+    <h2>Quem já confia na Acenou</h2>
+    <p class="sub">Sites no ar, trazendo cliente de verdade.</p>
+  </div>
+  <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:44px">
+    <a class="card" href="https://www.xrservicesllc.com" target="_blank" rel="noopener" style="display:block;transition:.2s" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''">
+      <div style="height:90px;display:flex;align-items:center;margin-bottom:18px"><img src="img/xr-services-logo.png" alt="Logo da XR Services LLC" style="max-height:70px;width:auto"></div>
+      <h3>XR Services LLC</h3>
+      <p>Site institucional para empresa de pisos epóxi, pintura e limpeza comercial em Massachusetts, EUA. Serviços, portfólio e pedido de orçamento.</p>
+      <span style="color:var(--laranja-escuro);font-weight:600">Ver site →</span>
+    </a>
+    <a class="card zap-link" data-msg="Oi! Quero que o meu negócio seja o próximo projeto da Acenou." href="#" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2px dashed #f3b9a3;box-shadow:none;background:transparent">
+      <div class="icone">✨</div>
+      <h3>Seu negócio aqui</h3>
+      <p>Me chama e eu monto um exemplo grátis com a cara do seu negócio.</p>
+      <span style="color:var(--laranja-escuro);font-weight:600">Quero o meu →</span>
+    </a>
+  </div>
+</section>
+
+<!-- QUEM FAZ -->
+<section id="quem">
+  <div class="wrap quem">
+    <div class="foto-wrap"><img src="img/arthur.jpg" alt="Arthur, fundador da Acenou" class="foto-img"><span class="foto-aceno">👋</span></div>
+    <div>
+      <span class="tag">Quem faz</span>
+      <h2>Prazer, eu sou o Arthur 👋</h2>
+      <p>Moro em São Paulo há 7 anos, aqui na região do Ipiranga, e criei a Acenou para ajudar o comércio do bairro a ser encontrado na internet e a atender melhor seus clientes.</p>
+      <p>Aqui não tem agência grande nem atendente de call center: <strong>você fala direto comigo</strong>, do primeiro "oi" até o site no ar. E se precisar mudar algo depois, é só me chamar no WhatsApp.</p>
+      <p class="assinatura">Arthur · Fundador da Acenou</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0">
+  <div class="wrap center">
+    <span class="tag">Dúvidas</span>
+    <h2>Perguntas frequentes</h2>
+  </div>
+  <div class="wrap faq">
+    <details><summary>Preciso entender de tecnologia?</summary><p>Não. Você me manda as informações e fotos pelo WhatsApp e eu faço todo o resto. Você só aprova.</p></details>
+    <details><summary>O exemplo grátis é grátis mesmo?</summary><p>Sim. Eu monto um exemplo com as informações públicas do seu negócio pra você ver como ficaria. Se não gostar, não paga nada.</p></details>
+    <details><summary>Em quanto tempo o site fica pronto?</summary><p>Depois que você me manda as fotos e informações, o site fica pronto em poucos dias.</p></details>
+    <details><summary>Posso mudar coisas depois?</summary><p>Pode. No primeiro mês os ajustes já estão inclusos. Depois, você pode assinar a manutenção ou pedir alterações avulsas.</p></details>
+    <details><summary>O site tem mensalidade obrigatória?</summary><p>Não. O plano Site é pagamento único. A mensalidade só existe no plano com chatbot, que precisa de servidor rodando 24h, e na manutenção, que é opcional.</p></details>
+    <details><summary>E o domínio (seunegocio.com.br)?</summary><p>O domínio fica no seu nome e custa cerca de R$40 por ano. Eu cuido de toda a configuração pra você.</p></details>
+    <details><summary>O chatbot substitui meu atendimento?</summary><p>Ele resolve as perguntas repetidas e os agendamentos. Quando o cliente precisa de algo diferente, ele passa a conversa pra você.</p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section style="padding-top:0">
+  <div class="cta-final">
+    <h2>Seu cliente já está acenando. 👋</h2>
+    <p>Me chama no WhatsApp e eu monto um exemplo grátis do site do seu negócio.</p>
+    <a class="btn btn-zap zap-link" data-msg="Oi! Quero um exemplo grátis do site do meu negócio." href="#">
+      <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.8-5.3 11.8-11.9 0-3.2-1.2-6.2-3.3-8.3z"/></svg>
+      Chamar no WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a href="#" class="logo"><span>👋</span><span>Acen<b style="color:var(--laranja)">ou</b></span></a>
+    <div>Acenou · Arthur Ramos · CNPJ 49.004.678/0001-31 · São Paulo – SP · <a href="/privacidade.html" style="text-decoration:underline">Privacidade</a></div>
+    <div><!-- TROCAR: link do Instagram --><a href="#" style="font-weight:600">Instagram</a></div>
+  </div>
+</footer>
+
+<a class="zap-flutuante zap-link" data-msg="Oi! Vim pelo site da Acenou." href="#" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.8-5.3 11.8-11.9 0-3.2-1.2-6.2-3.3-8.3z"/></svg>
+</a>
+
+<script>
+  // Links de WhatsApp: todos usam o número configurado lá em cima
+  document.querySelectorAll('.zap-link').forEach(a => {
+    const msg = encodeURIComponent(a.dataset.msg || 'Oi! Vim pelo site da Acenou.');
+    a.href = `https://wa.me/${WHATSAPP}?text=${msg}`;
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+
+  // Demonstração do chatbot (simulação, não usa IA)
+  const chat = document.getElementById('chat');
+  const opcoes = document.getElementById('opcoes');
+  const hora = () => new Date().toLocaleTimeString('pt-BR', {hour:'2-digit', minute:'2-digit'});
+
+  const fluxo = {
+    inicio: {
+      bot: ['Oi! 🐶 Aqui é o assistente do <b>Pet Shop Exemplo</b>.', 'Como posso te ajudar?'],
+      opcoes: [['💰 Preço do banho','preco'], ['🕐 Horários','horario'], ['📅 Agendar','agendar']]
+    },
+    preco: {
+      bot: ['Nossos preços de banho:<br>🐕 Pequeno: R$50<br>🐕 Médio: R$65<br>🐕‍🦺 Grande: R$80', 'Banho + tosa a partir de R$90.'],
+      opcoes: [['📅 Agendar','agendar'], ['🕐 Horários','horario']]
+    },
+    horario: {
+      bot: ['Funcionamos de <b>terça a sábado, das 8h às 18h</b>. 📍 Rua Exemplo, 123 – Ipiranga.'],
+      opcoes: [['📅 Agendar','agendar'], ['💰 Preços','preco']]
+    },
+    agendar: {
+      bot: ['Ótimo! Tenho estes horários amanhã:'],
+      opcoes: [['09:00','confirma'], ['11:30','confirma'], ['15:00','confirma']]
+    },
+    confirma: {
+      bot: ['Prontinho! ✅ Seu horário está reservado.', 'Vou te mandar um lembrete amanhã cedo. Até lá! 🐾'],
+      opcoes: [['🔄 Recomeçar','inicio']]
+    }
+  };
+
+  function adiciona(texto, quem) {
+    const d = document.createElement('div');
+    d.className = 'msg ' + quem;
+    d.innerHTML = texto + `<span class="hora">${hora()}</span>`;
+    chat.appendChild(d);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function digitando() {
+    const d = document.createElement('div');
+    d.className = 'digitando';
+    d.innerHTML = '<i></i><i></i><i></i>';
+    chat.appendChild(d);
+    chat.scrollTop = chat.scrollHeight;
+    return d;
+  }
+
+  async function passo(id) {
+    opcoes.innerHTML = '';
+    if (id === 'inicio') chat.innerHTML = '';
+    for (const t of fluxo[id].bot) {
+      const dig = digitando();
+      await new Promise(r => setTimeout(r, 700));
+      dig.remove();
+      adiciona(t, 'bot');
+    }
+    fluxo[id].opcoes.forEach(([rotulo, prox]) => {
+      const b = document.createElement('button');
+      b.textContent = rotulo;
+      b.onclick = () => { adiciona(rotulo, 'cli'); passo(prox); };
+      opcoes.appendChild(b);
+    });
+  }
+
+  passo('inicio');
+</script>
+</body>
+</html>
