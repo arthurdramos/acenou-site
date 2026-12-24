@@ -120,7 +120,7 @@
   /* serviços */
   .servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
   .card{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:32px;box-shadow:var(--sombra)}
-  .card .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.6rem;margin-bottom:18px}
+  .card .icone{margin-bottom:18px}
   .card h3{font-size:1.25rem;margin-bottom:10px}
   .card p{color:var(--cinza);margin-bottom:14px}
   .card ul{list-style:none;display:grid;gap:7px;font-size:.95rem}
@@ -210,7 +210,6 @@
   .rec-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center;margin-top:44px}
   .rec-lista{display:grid;gap:22px}
   .rec{display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start}
-  .rec .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.5rem}
   .rec h3{font-size:1.12rem;margin-bottom:4px}
   .rec p{color:var(--cinza);font-size:.97rem}
   .tv{margin:0}
@@ -244,12 +243,67 @@
   /* contato */
   .contatos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
   .contato{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:30px 28px;display:flex;flex-direction:column;gap:6px}
-  .contato .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.5rem;margin-bottom:10px}
+  .contato .icone{margin-bottom:10px}
   .contato h3{font-size:1.1rem}
   .contato .dado{font-family:Poppins,sans-serif;font-weight:700;font-size:1.12rem;color:var(--azul);word-break:break-word}
   .contato p{color:var(--cinza);font-size:.95rem;flex:1;margin-bottom:12px}
   .contato .btn{justify-content:center;padding:12px 20px;font-size:.95rem}
   @media(max-width:860px){.contatos{grid-template-columns:1fr}}
+
+
+  /* ícones (traço, estilo Lucide): se redesenham com um movimento quando o mouse passa no cartão */
+  .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;flex:none}
+  .ico{width:26px;height:26px;fill:none;stroke:var(--laranja-escuro);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;overflow:visible;transform-box:fill-box;transform-origin:center}
+  .ico *{stroke-dasharray:1 0}
+  .ico-i{width:1.1em;height:1.1em;vertical-align:-.18em;margin-right:.4em;stroke:currentColor}
+  .ico-i.lar{stroke:var(--laranja)}
+  .dor .icone{background:rgba(255,107,61,.16);margin-bottom:14px} .dor .ico{stroke:var(--laranja)}
+  .nicho .icone{margin-bottom:4px}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a) .ico *{transform-box:view-box;transform-origin:12px 12px}
+  /* cada ícone com um movimento próprio no hover */
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-search{animation:lupa .9s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-clock path{animation:gira 1s cubic-bezier(.5,0,.3,1)}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-alarm{animation:tremor .6s linear}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-repeat path:nth-child(-n+2){animation:vaiDir .7s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-repeat path:nth-child(n+3){animation:vaiEsq .7s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-refresh{animation:gira .8s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-globe{animation:mundo 1s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-pin{animation:cai .7s cubic-bezier(.3,1.6,.5,1)}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-bot{animation:cabeca .8s ease} :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-bot path:nth-child(n+5){animation:pisca .8s ease;transform-origin:12px 14px}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-wrench{animation:aperta .8s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-bell{animation:sino .8s ease;transform-origin:50% 10%}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-tv{animation:liga .6s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-paw{animation:passo .8s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-sparkles{animation:brilha .9s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-hardhat{animation:capacete .7s cubic-bezier(.3,1.6,.5,1)}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-chat{animation:bolha .6s cubic-bezier(.3,1.8,.5,1);transform-origin:10% 90%}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-mail path{stroke-dasharray:1;animation:desenha .7s ease both}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-star{animation:estrela .9s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-card{animation:passa .7s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-insta circle,:is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-insta path:first-of-type{animation:foco .7s ease}
+  :is(.card,.dor,.nicho,.rec,.contato,.avulso,.preco,footer a):hover .ico-pointer{animation:clique .5s ease}
+  @keyframes desenha{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  @keyframes gira{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+  @keyframes lupa{0%,100%{transform:translate(0,0)}25%{transform:translate(-3px,-2px)}50%{transform:translate(2px,-3px)}75%{transform:translate(2px,2px)}}
+  @keyframes tremor{0%,100%{transform:rotate(0)}10%,30%,50%,70%{transform:rotate(-12deg)}20%,40%,60%,80%{transform:rotate(12deg)}}
+  @keyframes vaiDir{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+  @keyframes vaiEsq{0%,100%{transform:translateX(0)}50%{transform:translateX(-3px)}}
+  @keyframes mundo{0%,100%{transform:scaleX(1)}25%{transform:scaleX(.2)}50%{transform:scaleX(-1)}75%{transform:scaleX(.2)}}
+  @keyframes cai{0%{transform:translateY(-10px);opacity:0}100%{transform:translateY(0);opacity:1}}
+  @keyframes cabeca{0%,100%{transform:rotate(0)}30%{transform:rotate(-10deg)}65%{transform:rotate(8deg)}}
+  @keyframes pisca{0%,40%,60%,100%{transform:scaleY(1)}50%{transform:scaleY(.1)}}
+  @keyframes aperta{0%,100%{transform:rotate(0)}30%{transform:rotate(-35deg)}55%{transform:rotate(10deg)}75%{transform:rotate(-8deg)}}
+  @keyframes sino{0%,100%{transform:rotate(0)}15%{transform:rotate(18deg)}35%{transform:rotate(-15deg)}55%{transform:rotate(10deg)}75%{transform:rotate(-5deg)}}
+  @keyframes liga{0%{transform:scale(1,.05);opacity:.3}50%{transform:scale(1.1,.6);opacity:1}100%{transform:scale(1)}}
+  @keyframes passo{0%,100%{transform:translate(0,0) rotate(0)}30%{transform:translate(-2px,-4px) rotate(-15deg)}60%{transform:translate(2px,-2px) rotate(10deg)}}
+  @keyframes brilha{0%,100%{transform:scale(1) rotate(0)}40%{transform:scale(1.3) rotate(25deg)}70%{transform:scale(.9) rotate(-8deg)}}
+  @keyframes capacete{0%{transform:translateY(-9px) rotate(-12deg)}100%{transform:translateY(0) rotate(0)}}
+  @keyframes bolha{0%{transform:scale(.4)}100%{transform:scale(1)}}
+  @keyframes estrela{0%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.3)}100%{transform:rotate(360deg) scale(1)}}
+  @keyframes passa{0%,100%{transform:translateX(0)}35%{transform:translateX(5px) skewX(-8deg)}70%{transform:translateX(-2px)}}
+  @keyframes foco{0%,100%{transform:scale(1)}45%{transform:scale(.55)}}
+  @keyframes clique{0%,100%{transform:scale(1)}40%{transform:scale(.75) translate(2px,2px)}}
+  @media(prefers-reduced-motion:reduce){.ico,.ico *{animation:none!important}}
 
   footer{padding:48px 0 90px;color:var(--cinza);font-size:.9rem}
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
@@ -292,7 +346,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="tag">📍 Based in São Paulo, Brazil · Working with clients in Brazil and abroad</span>
+      <span class="tag"><svg class="ico ico-pin ico-i" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg>Based in São Paulo, Brazil · Working with clients in Brazil and abroad</span>
       <h1>Your customer waved,<br><span>you answered.</span></h1>
       <p>Websites and automatic WhatsApp customer service for <strong>pet shops</strong>, <strong>beauty clinics</strong> and local service businesses. Your business shows up on Google Maps and answers customers right away, even when you're busy.</p>
       <div class="hero-ctas">
@@ -302,7 +356,7 @@
         </a>
         <a class="btn btn-linha" href="#precos">See pricing</a>
       </div>
-      <p class="hero-obs">✨ I build a sample website tailored to your business. You only pay if you like it.</p>
+      <p class="hero-obs"><svg class="ico ico-sparkles ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path pathLength="1" d="M20 3v4"/><path pathLength="1" d="M22 5h-4"/><path pathLength="1" d="M4 17v2"/><path pathLength="1" d="M5 18H3"/></svg>I build a sample website tailored to your business. You only pay if you like it.</p>
     </div>
 
     <!-- celular com demonstração -->
@@ -320,7 +374,7 @@
       </div>
       <div class="aviso"><span class="ok">✓</span><span><b>New booking</b>Bath · tomorrow, 9 am</span></div>
       </div>
-      <p class="center" style="margin-top:22px;font-size:.88rem;color:var(--cinza)">👆 Try it: this is how the chatbot serves your customers</p>
+      <p class="center" style="margin-top:22px;font-size:.88rem;color:var(--cinza)"><svg class="ico ico-pointer ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14 4.1 12 6"/><path pathLength="1" d="m5.1 8-2.9-.8"/><path pathLength="1" d="m6 12-1.9 2"/><path pathLength="1" d="M7.2 2.2 8 5.1"/><path pathLength="1" d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg>Try it: this is how the chatbot serves your customers</p>
     </div>
   </div>
 </section>
@@ -332,9 +386,9 @@
     <h2>Your customer searches on Google…<br>and finds your competitor.</h2>
     <p class="sub">Businesses that only have Instagram lose customers every day, and never even find out.</p>
     <div class="dores">
-      <div class="dor"><div class="emoji">🔎</div><h3>Not on Google</h3><p>Someone searches "dog grooming near me" and your business isn't there. Whoever shows up gets the customer.</p></div>
-      <div class="dor"><div class="emoji">⏰</div><h3>Unanswered messages</h3><p>You're with a client, someone asks for a price on WhatsApp, waits 2 hours… and books with someone else.</p></div>
-      <div class="dor"><div class="emoji">🔁</div><h3>The same questions</h3><p>"How much is it?", "Any openings today?", "Where are you?". You answer these dozens of times a week.</p></div>
+      <div class="dor"><div class="icone"><svg class="ico ico-search" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="11" cy="11" r="8"/><path pathLength="1" d="m21 21-4.3-4.3"/></svg></div><h3>Not on Google</h3><p>Someone searches "dog grooming near me" and your business isn't there. Whoever shows up gets the customer.</p></div>
+      <div class="dor"><div class="icone"><svg class="ico ico-clock" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="10"/><path pathLength="1" d="M12 6v6l4 2"/></svg></div><h3>Unanswered messages</h3><p>You're with a client, someone asks for a price on WhatsApp, waits 2 hours… and books with someone else.</p></div>
+      <div class="dor"><div class="icone"><svg class="ico ico-repeat" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m17 2 4 4-4 4"/><path pathLength="1" d="M3 11v-1a4 4 0 0 1 4-4h14"/><path pathLength="1" d="m7 22-4-4 4-4"/><path pathLength="1" d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></div><h3>The same questions</h3><p>"How much is it?", "Any openings today?", "Where are you?". You answer these dozens of times a week.</p></div>
     </div>
   </div>
 </section>
@@ -348,25 +402,25 @@
   </div>
   <div class="wrap servicos">
     <div class="card">
-      <div class="icone">🌐</div>
+      <div class="icone"><svg class="ico ico-globe" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="10"/><path pathLength="1" d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path pathLength="1" d="M2 12h20"/></svg></div>
       <h3>Business website</h3>
       <p>A page that presents your business and sends customers to your WhatsApp. Not an online store.</p>
       <ul><li>Services and prices</li><li>Photos of your work</li><li>Map and opening hours</li><li>Book-on-WhatsApp button</li><li>Works perfectly on mobile</li></ul>
     </div>
     <div class="card">
-      <div class="icone">📍</div>
+      <div class="icone"><svg class="ico ico-pin" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg></div>
       <h3>Google Business Profile</h3>
       <p>Your business on Google Maps when customers search "near me".</p>
       <ul><li>Complete, verified profile</li><li>Services, prices and hours</li><li>Photos of your work</li><li>WhatsApp button</li></ul>
     </div>
     <div class="card">
-      <div class="icone">🤖</div>
+      <div class="icone"><svg class="ico ico-bot" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 8V4H8"/><rect pathLength="1" width="16" height="12" x="4" y="8" rx="2"/><path pathLength="1" d="M2 14h2"/><path pathLength="1" d="M20 14h2"/><path pathLength="1" d="M15 13v2"/><path pathLength="1" d="M9 13v2"/></svg></div>
       <h3>WhatsApp chatbot</h3>
       <p>An assistant that answers your customers instantly, 24 hours a day.</p>
       <ul><li>Answers prices and hours</li><li>Books appointments</li><li>Reminds customers the day before</li><li>Hands over to you when needed</li><li>Speaks in your business's voice</li></ul>
     </div>
     <div class="card">
-      <div class="icone">🛠️</div>
+      <div class="icone"><svg class="ico ico-wrench" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
       <h3>Maintenance</h3>
       <p>New prices? A new promotion? Just send me a message.</p>
       <ul><li>I update prices and services</li><li>I publish promotions</li><li>I swap photos</li><li>Support via WhatsApp</li></ul>
@@ -383,10 +437,10 @@
   </div>
   <div class="wrap rec-grid">
     <div class="rec-lista">
-      <div class="rec"><div class="icone">⏰</div><div><h3>Reminder the day before</h3><p>The day before, the customer gets a reminder with "I'll be there" and "I need to reschedule" buttons. Fewer no-shows.</p></div></div>
-      <div class="rec"><div class="icone">🔁</div><div><h3>Reschedules and cancels on WhatsApp</h3><p>Customers change their time on their own, any time. The old slot is only released once the new one is secured.</p></div></div>
-      <div class="rec"><div class="icone">🙋</div><div><h3>Calls you when needed</h3><p>Someone wants to talk to a person? You get an alert on WhatsApp and by email. When you reply from your phone, the assistant steps out of the conversation.</p></div></div>
-      <div class="rec"><div class="icone">📺</div><div><h3>Your business dashboard</h3><p>Today's schedule, the next appointment, who's waiting and the week's activity, on the shop's TV or your phone. Customer conversations never show up on the dashboard.</p></div></div>
+      <div class="rec"><div class="icone"><svg class="ico ico-alarm" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="13" r="8"/><path pathLength="1" d="M12 9v4l2 2"/><path pathLength="1" d="M5 3 2 6"/><path pathLength="1" d="m22 6-3-3"/><path pathLength="1" d="M6.38 18.7 4 21"/><path pathLength="1" d="M17.64 18.67 20 21"/></svg></div><div><h3>Reminder the day before</h3><p>The day before, the customer gets a reminder with "I'll be there" and "I need to reschedule" buttons. Fewer no-shows.</p></div></div>
+      <div class="rec"><div class="icone"><svg class="ico ico-refresh" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path pathLength="1" d="M21 3v5h-5"/><path pathLength="1" d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path pathLength="1" d="M8 16H3v5"/></svg></div><div><h3>Reschedules and cancels on WhatsApp</h3><p>Customers change their time on their own, any time. The old slot is only released once the new one is secured.</p></div></div>
+      <div class="rec"><div class="icone"><svg class="ico ico-bell" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M10.268 21a2 2 0 0 0 3.464 0"/><path pathLength="1" d="M22 8c0-2.3-.8-4.3-2-6"/><path pathLength="1" d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/><path pathLength="1" d="M4 2C2.8 3.7 2 5.7 2 8"/></svg></div><div><h3>Calls you when needed</h3><p>Someone wants to talk to a person? You get an alert on WhatsApp and by email. When you reply from your phone, the assistant steps out of the conversation.</p></div></div>
+      <div class="rec"><div class="icone"><svg class="ico ico-tv" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" width="20" height="15" x="2" y="7" rx="2" ry="2"/><path pathLength="1" d="M17 2l-5 5-5-5"/></svg></div><div><h3>Your business dashboard</h3><p>Today's schedule, the next appointment, who's waiting and the week's activity, on the shop's TV or your phone. Customer conversations never show up on the dashboard.</p></div></div>
     </div>
     <figure class="tv" aria-label="Example of the business dashboard on a TV">
       <div class="tv-tela"><div class="tp" aria-hidden="true">
@@ -425,19 +479,19 @@
   </div>
   <div class="wrap nicho-grid">
     <div class="nicho">
-      <div style="font-size:2.4rem">🐾</div>
+      <div class="icone"><svg class="ico ico-paw" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="11" cy="4" r="2"/><circle pathLength="1" cx="18" cy="8" r="2"/><circle pathLength="1" cx="20" cy="16" r="2"/><path pathLength="1" d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg></div>
       <h3>Pet shops and grooming</h3>
       <p>A full schedule, owners asking grooming prices all day, customers forgetting their appointment… The chatbot handles it while you take care of the pets.</p>
       <div class="exemplos"><span>Grooming bookings</span><span>Prices by size</span><span>Pet taxi</span><span>Day-before reminders</span></div>
     </div>
     <div class="nicho">
-      <div style="font-size:2.4rem">💆‍♀️</div>
+      <div class="icone"><svg class="ico ico-sparkles" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path pathLength="1" d="M20 3v4"/><path pathLength="1" d="M22 5h-4"/><path pathLength="1" d="M4 17v2"/><path pathLength="1" d="M5 18H3"/></svg></div>
       <h3>Beauty clinics</h3>
       <p>Clients want to see results, know the price and book a consultation. A beautiful website builds trust, and the chatbot answers instantly, without you stopping a treatment.</p>
       <div class="exemplos"><span>Free consultation</span><span>Packages</span><span>Before and after</span><span>Appointment confirmation</span></div>
     </div>
     <div class="nicho">
-      <div style="font-size:2.4rem">🏗️</div>
+      <div class="icone"><svg class="ico ico-hardhat" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path pathLength="1" d="M14 6a6 6 0 0 1 6 6v3"/><path pathLength="1" d="M4 15v-3a6 6 0 0 1 6-6"/><rect pathLength="1" x="2" y="15" width="20" height="4" rx="1"/></svg></div>
       <h3>Construction and contractors</h3>
       <p>Clients want to see finished work before asking for a quote. A portfolio website builds credibility, and the chatbot collects the job details while you're on site.</p>
       <div class="exemplos"><span>Project portfolio</span><span>Quote requests</span><span>Renovations</span><span>Flooring and painting</span></div>
@@ -475,11 +529,11 @@
       <div class="valor">$497</div>
       <span class="a-partir">one-time payment</span>
       <ul><li>One-page business website</li><li>Services, photos, map and hours</li><li>WhatsApp button</li><li>Mobile-optimized</li><li>Tweaks included in the 1st month</li></ul>
-      <p class="nota-card">📍 To show up on Google Maps, add a Google Business Profile ($297).</p>
+      <p class="nota-card"><svg class="ico ico-pin ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg>To show up on Google Maps, add a Google Business Profile ($297).</p>
       <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Website plan." href="#">I want this</a>
     </div>
     <div class="preco destaque">
-      <span class="selo">⭐ Most complete</span>
+      <span class="selo"><svg class="ico ico-star ico-i" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>Most complete</span>
       <h3>Website + Chatbot + Google Business Profile</h3>
       <p class="desc">To show up on Google Maps and answer instantly, 24/7.</p>
       <span class="a-partir">starting at</span>
@@ -503,12 +557,12 @@
   <div class="wrap">
     <h3 class="avulsos-tit">Only need one piece? Standalone services</h3>
     <div class="avulsos">
-      <div class="avulso"><h4>📍 Google Business Profile</h4><p>Your Google Maps profile set up: categories, services, photos, hours and a WhatsApp button.</p><div class="av-preco">$297 <small>one-time</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Google Business Profile setup." href="#">I want this</a></div>
-      <div class="avulso"><h4>🤖 Chatbot only</h4><p>For those who already manage their own Google Business Profile and just want to answer instantly, 24/7.</p><div class="av-preco">$697 <small>setup + $99/month</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Chatbot only plan." href="#">I want this</a></div>
-      <div class="avulso"><h4>🛠️ Website maintenance</h4><p>Already have a website? I update prices, promotions and photos, with WhatsApp support. Cancel anytime.</p><div class="av-preco">$50 <small>/month</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in Maintenance." href="#">I want this</a></div>
+      <div class="avulso"><h4><svg class="ico ico-pin ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg>Google Business Profile</h4><p>Your Google Maps profile set up: categories, services, photos, hours and a WhatsApp button.</p><div class="av-preco">$297 <small>one-time</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Google Business Profile setup." href="#">I want this</a></div>
+      <div class="avulso"><h4><svg class="ico ico-bot ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 8V4H8"/><rect pathLength="1" width="16" height="12" x="4" y="8" rx="2"/><path pathLength="1" d="M2 14h2"/><path pathLength="1" d="M20 14h2"/><path pathLength="1" d="M15 13v2"/><path pathLength="1" d="M9 13v2"/></svg>Chatbot only</h4><p>For those who already manage their own Google Business Profile and just want to answer instantly, 24/7.</p><div class="av-preco">$697 <small>setup + $99/month</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Chatbot only plan." href="#">I want this</a></div>
+      <div class="avulso"><h4><svg class="ico ico-wrench ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Website maintenance</h4><p>Already have a website? I update prices, promotions and photos, with WhatsApp support. Cancel anytime.</p><div class="av-preco">$50 <small>/month</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in Maintenance." href="#">I want this</a></div>
     </div>
   </div>
-  <p class="pagamento wrap">💳 Card or bank transfer · <strong>50% to start, 50% on delivery</strong> · You approve before paying the rest</p>
+  <p class="pagamento wrap"><svg class="ico ico-card ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" width="20" height="14" x="2" y="5" rx="2"/><path pathLength="1" d="M2 10h20"/></svg>Card or bank transfer · <strong>50% to start, 50% on delivery</strong> · You approve before paying the rest</p>
 </section>
 
 <!-- PROJETOS -->
@@ -532,7 +586,7 @@
       <span style="color:var(--laranja-escuro);font-weight:600">Website in progress · see Instagram →</span>
     </a>
     <a class="card zap-link" data-msg="Hi! I want my business to be Acenou's next project." href="#" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2px dashed #f3b9a3;box-shadow:none;background:transparent">
-      <div class="icone">✨</div>
+      <div class="icone"><svg class="ico ico-sparkles" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path pathLength="1" d="M20 3v4"/><path pathLength="1" d="M22 5h-4"/><path pathLength="1" d="M4 17v2"/><path pathLength="1" d="M5 18H3"/></svg></div>
       <h3>Your business here</h3>
       <p>Message me and I'll build a free sample tailored to your business.</p>
       <span style="color:var(--laranja-escuro);font-weight:600">I want mine →</span>
@@ -596,9 +650,9 @@
     <p class="sub">Pick whatever is easiest for you. I'm the one who answers.</p>
   </div>
   <div class="wrap contatos">
-    <div class="contato"><div class="icone">💬</div><h3>WhatsApp</h3><div class="dado">+55 11 99411-1001</div><p>The fastest way: ask questions and get your free sample.</p><a class="btn btn-zap zap-link" data-msg="Hi! I found Acenou's website." href="#">Message me on WhatsApp</a></div>
-    <div class="contato"><div class="icone">✉️</div><h3>Email</h3><div class="dado">contato@acenou.com.br</div><p>For proposals, contracts and documents.</p><a class="btn btn-linha" href="mailto:contato@acenou.com.br">Send an email</a></div>
-    <div class="contato"><div class="icone">📍</div><h3>Where I work</h3><div class="dado">Brazil and abroad</div><p>Everything done remotely, over WhatsApp and video calls.</p><a class="btn btn-linha" href="#projetos">See projects</a></div>
+    <div class="contato"><div class="icone"><svg class="ico ico-chat" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><h3>WhatsApp</h3><div class="dado">+55 11 99411-1001</div><p>The fastest way: ask questions and get your free sample.</p><a class="btn btn-zap zap-link" data-msg="Hi! I found Acenou's website." href="#">Message me on WhatsApp</a></div>
+    <div class="contato"><div class="icone"><svg class="ico ico-mail" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" width="20" height="16" x="2" y="4" rx="2"/><path pathLength="1" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><h3>Email</h3><div class="dado">contato@acenou.com.br</div><p>For proposals, contracts and documents.</p><a class="btn btn-linha" href="mailto:contato@acenou.com.br">Send an email</a></div>
+    <div class="contato"><div class="icone"><svg class="ico ico-pin" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg></div><h3>Where I work</h3><div class="dado">Brazil and abroad</div><p>Everything done remotely, over WhatsApp and video calls.</p><a class="btn btn-linha" href="#projetos">See projects</a></div>
   </div>
 </section>
 
@@ -606,7 +660,7 @@
   <div class="wrap foot">
     <a href="#" class="logo"><span>👋</span><span>Acen<b style="color:var(--laranja)">ou</b></span></a>
     <div>Acenou · Arthur Ramos · CNPJ 49.004.678/0001-31 · São Paulo, Brazil · <a href="mailto:contato@acenou.com.br" style="text-decoration:underline">contato@acenou.com.br</a> · <a href="/privacidade.html" style="text-decoration:underline">Privacy (Portuguese)</a></div>
-    <div><!-- TROCAR: link do Instagram --><a href="#" style="font-weight:600">Instagram</a></div>
+    <div><a href="https://www.instagram.com/acenou.brasil/" target="_blank" rel="noopener" style="font-weight:600"><svg class="ico ico-insta ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" width="20" height="20" x="2" y="2" rx="5" ry="5"/><path pathLength="1" d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path pathLength="1" d="M17.5 6.5h.01"/></svg>@acenou.brasil</a></div>
   </div>
 </footer>
 
