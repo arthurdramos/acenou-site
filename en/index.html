@@ -305,6 +305,21 @@
   @keyframes clique{0%,100%{transform:scale(1)}40%{transform:scale(.75) translate(2px,2px)}}
   @media(prefers-reduced-motion:reduce){.ico,.ico *{animation:none!important}}
 
+  /* comparação: bot de menu x assistente */
+  .compara{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:900px;margin-top:40px}
+  .lado{border-radius:20px;padding:22px;border:1px solid var(--borda)}
+  .lado h3{font-size:1rem;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+  .lado.ruim{background:#F3F1EE}
+  .lado.ruim h3::before{content:"✕";color:#B4433A;font-weight:800}
+  .lado.bom{background:#fff;border-color:var(--laranja);box-shadow:0 18px 40px -22px rgba(255,107,61,.45)}
+  .lado.bom h3::before{content:"✓";color:var(--zap-escuro);font-weight:800}
+  .mini{background:#ECE5DD;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+  .mini .msg{max-width:88%}
+  .lado.ruim .mini{filter:saturate(.4)}
+  .compara-obs{margin-top:22px;color:var(--cinza);font-weight:600}
+  @media(max-width:760px){.compara{grid-template-columns:1fr}}
+  .aviso{transition:opacity .4s,transform .4s} .aviso.escondido{opacity:0;transform:translateY(8px)}
+
   footer{padding:48px 0 90px;color:var(--cinza);font-size:.9rem}
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
   .foot .logo{font-size:1.25rem;color:var(--azul)}
@@ -348,7 +363,7 @@
     <div>
       <span class="tag"><svg class="ico ico-pin ico-i" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg>Based in São Paulo, Brazil · Working with clients in Brazil and abroad</span>
       <h1>Your customer waved,<br><span>you answered.</span></h1>
-      <p>Websites and automatic WhatsApp customer service for <strong>pet shops</strong>, <strong>beauty clinics</strong> and local service businesses. Your business shows up on Google Maps and answers customers right away, even when you're busy.</p>
+      <p>An assistant on your WhatsApp that <strong>talks like a person</strong>: it understands what customers write, answers right away and books appointments on its own, even when you're busy. For <strong>pet shops</strong>, <strong>beauty clinics</strong> and local service businesses, with a website and Google Business Profile if you want them.</p>
       <div class="hero-ctas">
         <a class="btn btn-zap zap-link" data-msg="Hi! I'd like to see a free website sample for my business." href="#">
           <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.3 13H13v4.3c0 .6-.4 1-1 1s-1-.4-1-1V13H6.7c-.6 0-1-.4-1-1s.4-1 1-1H11V6.7c0-.6.4-1 1-1s1 .4 1 1V11h4.3c.6 0 1 .4 1 1s-.4 1-1 1z"/></svg>
@@ -372,9 +387,9 @@
           <div class="opcoes" id="opcoes"></div>
         </div>
       </div>
-      <div class="aviso"><span class="ok">✓</span><span><b>New booking</b>Bath · tomorrow, 9 am</span></div>
+      <div class="aviso escondido"><span class="ok">✓</span><span><b>New booking</b>Thor · Saturday, 10:30am</span></div>
       </div>
-      <p class="center" style="margin-top:22px;font-size:.88rem;color:var(--cinza)"><svg class="ico ico-pointer ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14 4.1 12 6"/><path pathLength="1" d="m5.1 8-2.9-.8"/><path pathLength="1" d="m6 12-1.9 2"/><path pathLength="1" d="M7.2 2.2 8 5.1"/><path pathLength="1" d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg>Try it: this is how the chatbot serves your customers</p>
+      <p class="center" style="margin-top:22px;font-size:.88rem;color:var(--cinza)"><svg class="ico ico-pointer ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14 4.1 12 6"/><path pathLength="1" d="m5.1 8-2.9-.8"/><path pathLength="1" d="m6 12-1.9 2"/><path pathLength="1" d="M7.2 2.2 8 5.1"/><path pathLength="1" d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg>It understands customers the way they write. No "press 1" menus.</p>
     </div>
   </div>
 </section>
@@ -383,14 +398,43 @@
 <section class="problema">
   <div class="wrap">
     <span class="tag">The problem</span>
-    <h2>Your customer searches on Google…<br>and finds your competitor.</h2>
-    <p class="sub">Businesses that only have Instagram lose customers every day, and never even find out.</p>
+    <h2>Your customer sends a message…<br>and books with your competitor.</h2>
+    <p class="sub">Every slow reply loses you customers, and you never even find out.</p>
     <div class="dores">
       <div class="dor"><div class="icone"><svg class="ico ico-clock" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="10"/><path pathLength="1" d="M12 6v6l4 2"/></svg></div><h3>Unanswered messages</h3><p>You're with a client, someone asks for a price on WhatsApp, waits 2 hours… and books with someone else.</p></div>
       <div class="dor"><div class="icone"><svg class="ico ico-repeat" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m17 2 4 4-4 4"/><path pathLength="1" d="M3 11v-1a4 4 0 0 1 4-4h14"/><path pathLength="1" d="m7 22-4-4 4-4"/><path pathLength="1" d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></div><h3>The same questions</h3><p>"How much is it?", "Any openings today?", "Where are you?". You answer these dozens of times a week.</p></div>
       <div class="dor"><div class="icone"><svg class="ico ico-search" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="11" cy="11" r="8"/><path pathLength="1" d="m21 21-4.3-4.3"/></svg></div><h3>Not on Google</h3><p>Someone searches "dog grooming near me" and your business isn't there. Whoever shows up gets the customer.</p></div>
     </div>
   </div>
+</section>
+
+<!-- CONVERSA -->
+<section id="conversa">
+  <div class="wrap center">
+    <span class="tag">Real conversations</span>
+    <h2>Talks like a person, not a robot menu</h2>
+    <p class="sub">Most WhatsApp bots work with menus: press 1, press 2. Your assistant understands messages the way customers write them, slang and typos included, and answers right away.</p>
+  </div>
+  <div class="wrap compara">
+    <div class="lado ruim">
+      <h3>Typical menu bot</h3>
+      <div class="mini">
+        <div class="msg bot">Hello! Press <b>1</b> for prices, <b>2</b> for hours, <b>3</b> to talk to an agent.</div>
+        <div class="msg cli">how much for a bath for a golden? he rolled in mud lol</div>
+        <div class="msg bot">Invalid option. Press 1, 2 or 3.</div>
+      </div>
+    </div>
+    <div class="lado bom">
+      <h3>Acenou assistant</h3>
+      <div class="mini">
+        <div class="msg cli">how much for a bath for a golden? he rolled in mud lol</div>
+        <div class="msg bot">Haha, it happens! 😄 Goldens are large dogs: a bath is <b>$70</b>. Want me to check a time? Tomorrow I have 9am and 3pm.</div>
+        <div class="msg cli">3pm</div>
+        <div class="msg bot">Booked! ✅ Tomorrow at 3pm. Just message me if you need anything.</div>
+      </div>
+    </div>
+  </div>
+  <p class="center compara-obs">And when it doesn't know the answer, it calls you.</p>
 </section>
 
 <!-- SERVIÇOS -->
@@ -615,6 +659,7 @@
     <h2>Frequently asked questions</h2>
   </div>
   <div class="wrap faq">
+    <details><summary>Does the chatbot sound like a robot?</summary><p>No. There's no "press 1" menu. It understands messages the way customers write them, with slang, abbreviations and typos, and answers with your business information: prices, hours, services and availability. When it doesn't know something or the customer asks for a person, it calls you. It answers written messages. It can't understand voice notes or photos yet: in those cases, it asks the customer to type.</p></details>
     <details><summary>Do I need to be tech-savvy?</summary><p>No. You send me the information and photos on WhatsApp and I do the rest. You just approve.</p></details>
     <details><summary>Is the free sample really free?</summary><p>Yes. I build a sample using your business's public information so you can see how it would look. If you don't like it, you pay nothing.</p></details>
     <details><summary>Can the website sell online, like a store?</summary><p>No. It's a business website: it shows your services, prices, photos, address and hours, and sends customers straight to your WhatsApp to book or buy. An online store with a cart and online payments is a different kind of project.</p></details>
@@ -677,33 +722,20 @@
     a.rel = 'noopener';
   });
 
-  // Demonstração do chatbot (simulação, não usa IA)
+  // Demonstração do chatbot (roteiro fixo, não usa IA): o cliente escreve do jeito que fala
   const chat = document.getElementById('chat');
   const opcoes = document.getElementById('opcoes');
+  const aviso = document.querySelector('#demo .aviso');
   const hora = () => new Date().toLocaleTimeString('en-US', {hour:'2-digit', minute:'2-digit'});
-
-  const fluxo = {
-    inicio: {
-      bot: ['Hi! 🐶 This is the <b>Sample Pet Shop</b> assistant.', 'How can I help you?'],
-      opcoes: [['💰 Grooming prices','preco'], ['🕐 Hours','horario'], ['📅 Book','agendar']]
-    },
-    preco: {
-      bot: ['Our bath prices:<br>🐕 Small: $40<br>🐕 Medium: $55<br>🐕‍🦺 Large: $70', 'Bath + haircut from $75.'],
-      opcoes: [['📅 Book','agendar'], ['🕐 Hours','horario']]
-    },
-    horario: {
-      bot: ['We\'re open <b>Tuesday to Saturday, 8am to 6pm</b>. 📍 123 Sample Street.'],
-      opcoes: [['📅 Book','agendar'], ['💰 Prices','preco']]
-    },
-    agendar: {
-      bot: ['Great! I have these times tomorrow:'],
-      opcoes: [['9:00 am','confirma'], ['11:30 am','confirma'], ['3:00 pm','confirma']]
-    },
-    confirma: {
-      bot: ['All set! ✅ Your appointment is booked.', 'I\'ll send you a reminder the day before. See you! 🐾'],
-      opcoes: [['🔄 Start over','inicio']]
-    }
-  };
+  const espera = (ms) => new Promise(r => setTimeout(r, ms));
+  const roteiro = [
+    ['cli', 'hi, any openings saturday morning for my shih tzu? his fur is a total mess lol'],
+    ['bot', 'Hi! Sure thing 🐶 For matted fur, a bath and haircut works best. Saturday morning I have <b>9am</b> or <b>10:30am</b>. Which one works?'],
+    ['cli', '10:30 pls. how much?'],
+    ['bot', 'For a small dog, bath and haircut is <b>$75</b>. What\'s his name?'],
+    ['cli', 'thor'],
+    ['bot', 'Done! ✅ <b>Thor</b>, Saturday at 10:30am, bath and haircut. I\'ll send you a reminder on Friday. See you! 🐾', 'aviso']
+  ];
 
   function adiciona(texto, quem) {
     const d = document.createElement('div');
@@ -722,24 +754,26 @@
     return d;
   }
 
-  async function passo(id) {
-    opcoes.innerHTML = '';
-    if (id === 'inicio') chat.innerHTML = '';
-    for (const t of fluxo[id].bot) {
-      const dig = digitando();
-      await new Promise(r => setTimeout(r, 700));
-      dig.remove();
-      adiciona(t, 'bot');
+  let rodada = 0;
+  async function toca() {
+    const minha = ++rodada;
+    chat.innerHTML = ''; opcoes.innerHTML = ''; aviso.classList.add('escondido');
+    await espera(600);
+    for (const [quem, texto, extra] of roteiro) {
+      if (minha !== rodada) return;
+      if (quem === 'bot') { const dig = digitando(); await espera(1300); dig.remove(); }
+      else await espera(900);
+      if (minha !== rodada) return;
+      adiciona(texto, quem);
+      if (extra === 'aviso') { await espera(500); aviso.classList.remove('escondido'); }
     }
-    fluxo[id].opcoes.forEach(([rotulo, prox]) => {
-      const b = document.createElement('button');
-      b.textContent = rotulo;
-      b.onclick = () => { adiciona(rotulo, 'cli'); passo(prox); };
-      opcoes.appendChild(b);
-    });
+    const b = document.createElement('button');
+    b.textContent = '↻ Watch again';
+    b.onclick = toca;
+    opcoes.appendChild(b);
   }
 
-  passo('inicio');
+  toca();
 </script>
 </body>
 </html>
