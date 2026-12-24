@@ -205,6 +205,52 @@
   .cta-final p{opacity:.95;font-size:1.1rem;max-width:560px;margin:0 auto 30px}
   .cta-final .btn-zap{background:#fff;color:var(--zap-escuro);box-shadow:0 10px 24px rgba(0,0,0,.15)}
 
+
+  /* recursos do chatbot + painel na TV */
+  .rec-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center;margin-top:44px}
+  .rec-lista{display:grid;gap:22px}
+  .rec{display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start}
+  .rec .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.5rem}
+  .rec h3{font-size:1.12rem;margin-bottom:4px}
+  .rec p{color:var(--cinza);font-size:.97rem}
+  .tv{margin:0}
+  .tv-tela{background:#111;border-radius:18px;padding:10px;box-shadow:0 30px 60px -18px rgba(27,42,65,.45)}
+  .tp{background:#0F1626;color:#E8ECF4;border-radius:10px;padding:14px;font-family:Inter,system-ui,sans-serif;font-size:11px;line-height:1.35}
+  .tp-top{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .tp-top b{font-family:Poppins,sans-serif;font-size:15px}
+  .tp-tag{font-size:9.5px;font-weight:600;color:#4ADE80;background:rgba(74,222,128,.13);border-radius:999px;padding:2px 8px}
+  .tp-hora{margin-left:auto;font-size:18px;font-weight:600}
+  .tp-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:7px}
+  .tp-c{background:#18213A;border:1px solid #263252;border-radius:8px;padding:8px 9px;min-width:0}
+  .tp-c small{display:block;color:#B3BCCD;font-size:9.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tp-c strong{display:block;font-size:19px;font-weight:600;line-height:1.15;margin:2px 0}
+  .tp-c em{font-style:normal;color:#8590A6;font-size:9px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tp-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:7px}
+  .tp-grid .tp-c{padding:9px 10px}
+  .tp-grid h4{font-size:11px;font-weight:600;margin-bottom:6px}
+  .tp-l{display:grid;grid-template-columns:38px 1fr auto;gap:6px;align-items:center;padding:5px 0;border-top:1px solid #1F2944}
+  .tp-l.feito{opacity:.45} .tp-l.agora{background:rgba(255,107,61,.14);margin:0 -10px;padding:5px 10px;border-top-color:transparent}
+  .tp-l b{font-weight:600} .tp-l span{color:#B3BCCD}
+  .tp-ag{font-size:8.5px;font-weight:600;color:#FBBF24;background:rgba(251,191,36,.13);border-radius:999px;padding:1px 6px}
+  .tp-e{display:grid;grid-template-columns:16px 1fr;gap:6px;padding:5px 0;border-top:1px solid #1F2944}
+  .tp-e i{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:10px}
+  .tp-e .n{background:rgba(74,222,128,.13);color:#4ADE80} .tp-e .r{background:rgba(251,191,36,.13);color:#FBBF24} .tp-e .x{background:rgba(248,113,113,.13);color:#F87171}
+  .tp-e span{color:#B3BCCD}
+  .tv-pe{width:28%;height:12px;margin:0 auto;background:#2b2b2e;border-radius:0 0 10px 10px}
+  .tv figcaption{text-align:center;color:var(--cinza);font-size:.88rem;margin-top:14px}
+  @media(max-width:960px){.rec-grid{grid-template-columns:1fr}}
+  @media(max-width:560px){.tp-kpis{grid-template-columns:1fr 1fr}.tp-grid{grid-template-columns:1fr}.tp-grid .tp-c:last-child{display:none}}
+
+  /* contato */
+  .contatos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  .contato{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:30px 28px;display:flex;flex-direction:column;gap:6px}
+  .contato .icone{width:54px;height:54px;border-radius:14px;background:var(--laranja-claro);display:grid;place-items:center;font-size:1.5rem;margin-bottom:10px}
+  .contato h3{font-size:1.1rem}
+  .contato .dado{font-family:Poppins,sans-serif;font-weight:700;font-size:1.12rem;color:var(--azul);word-break:break-word}
+  .contato p{color:var(--cinza);font-size:.95rem;flex:1;margin-bottom:12px}
+  .contato .btn{justify-content:center;padding:12px 20px;font-size:.95rem}
+  @media(max-width:860px){.contatos{grid-template-columns:1fr}}
+
   footer{padding:48px 0 90px;color:var(--cinza);font-size:.9rem}
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
   .foot .logo{font-size:1.25rem;color:var(--azul)}
@@ -226,10 +272,12 @@
     <nav class="menu">
       <a href="#servicos">Services</a>
       <a href="#demo">Demo</a>
+      <a href="#recursos">Features</a>
       <a href="#como">How it works</a>
       <a href="#precos">Pricing</a>
       <a href="#projetos">Projects</a>
       <a href="#quem">About</a>
+      <a href="#contato">Contact</a>
     </nav>
     <div class="nav-dir">
     <a class="lang" href="/" hreflang="pt-BR" lang="pt-BR" title="Versão em português"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#009C3B"/><path d="M30 4 56 21 30 38 4 21z" fill="#FFDF00"/><circle cx="30" cy="21" r="9" fill="#002776"/></svg>PT</a>
@@ -316,7 +364,7 @@
       <div class="icone">🤖</div>
       <h3>WhatsApp chatbot</h3>
       <p>An assistant that answers your customers instantly, 24 hours a day.</p>
-      <ul><li>Answers prices and hours</li><li>Books appointments</li><li>Sends reminders</li><li>Hands over to you when needed</li><li>Speaks in your business's voice</li></ul>
+      <ul><li>Answers prices and hours</li><li>Books appointments</li><li>Reminds customers the day before</li><li>Hands over to you when needed</li><li>Speaks in your business's voice</li></ul>
     </div>
     <div class="card">
       <div class="icone">🛠️</div>
@@ -324,6 +372,49 @@
       <p>New prices? A new promotion? Just send me a message.</p>
       <ul><li>I update prices and services</li><li>I publish promotions</li><li>I swap photos</li><li>Support via WhatsApp</li></ul>
     </div>
+  </div>
+</section>
+
+<!-- CHATBOT FEATURES -->
+<section id="recursos" style="background:#fff;border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)">
+  <div class="wrap center">
+    <span class="tag">Inside the chatbot</span>
+    <h2>It doesn't just answer: it runs your schedule</h2>
+    <p class="sub">From the first "hi" to the day of the appointment, without you stopping what you're doing.</p>
+  </div>
+  <div class="wrap rec-grid">
+    <div class="rec-lista">
+      <div class="rec"><div class="icone">⏰</div><div><h3>Reminder the day before</h3><p>The day before, the customer gets a reminder with "I'll be there" and "I need to reschedule" buttons. Fewer no-shows.</p></div></div>
+      <div class="rec"><div class="icone">🔁</div><div><h3>Reschedules and cancels on WhatsApp</h3><p>Customers change their time on their own, any time. The old slot is only released once the new one is secured.</p></div></div>
+      <div class="rec"><div class="icone">🙋</div><div><h3>Calls you when needed</h3><p>Someone wants to talk to a person? You get an alert on WhatsApp and by email. When you reply from your phone, the assistant steps out of the conversation.</p></div></div>
+      <div class="rec"><div class="icone">📺</div><div><h3>Your business dashboard</h3><p>Today's schedule, the next appointment, who's waiting and the week's activity, on the shop's TV or your phone. Customer conversations never show up on the dashboard.</p></div></div>
+    </div>
+    <figure class="tv" aria-label="Example of the business dashboard on a TV">
+      <div class="tv-tela"><div class="tp" aria-hidden="true">
+        <div class="tp-top"><b>Sample Pet Shop</b><span class="tp-tag">● Open</span><span class="tp-hora">2:32 PM</span></div>
+        <div class="tp-kpis">
+          <div class="tp-c"><small>Appointments today</small><strong>7</strong><em>3 done</em></div>
+          <div class="tp-c"><small>Next appointment</small><strong>3:00</strong><em>Thor · Bath</em></div>
+          <div class="tp-c"><small>Chats right now</small><strong>2</strong><em>9 helped today</em></div>
+          <div class="tp-c"><small>Waiting for the team</small><strong>0</strong><em>nobody waiting</em></div>
+        </div>
+        <div class="tp-grid">
+          <div class="tp-c"><h4>Today's schedule</h4>
+            <div class="tp-l feito"><b>11:00</b><span>Nina · Bath</span><span></span></div>
+            <div class="tp-l agora"><b>2:00</b><span>Mel · Bath &amp; trim</span><span class="tp-ag">Now</span></div>
+            <div class="tp-l"><b>3:00</b><span>Thor · Bath</span><span></span></div>
+            <div class="tp-l"><b>4:30</b><span>Luna · Conditioning</span><span></span></div>
+          </div>
+          <div class="tp-c"><h4>Activity</h4>
+            <div class="tp-e"><i class="n">+</i><div><b>New booking</b><br><span>Bob · Fri 10:00</span></div></div>
+            <div class="tp-e"><i class="r">↻</i><div><b>Rescheduled</b><br><span>Max · Thu 9:00 → Sat 11:00</span></div></div>
+            <div class="tp-e"><i class="x">×</i><div><b>Canceled</b><br><span>Lola · Fri 4:00</span></div></div>
+          </div>
+        </div>
+      </div></div>
+      <div class="tv-pe"></div>
+      <figcaption>Business dashboard on the shop's TV · sample data</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -337,8 +428,8 @@
     <div class="nicho">
       <div style="font-size:2.4rem">🐾</div>
       <h3>Pet shops and grooming</h3>
-      <p>A full schedule, owners asking grooming prices all day, vaccine reminders… The chatbot handles it while you take care of the pets.</p>
-      <div class="exemplos"><span>Grooming bookings</span><span>Prices by size</span><span>Pet taxi</span><span>Reminders</span></div>
+      <p>A full schedule, owners asking grooming prices all day, customers forgetting their appointment… The chatbot handles it while you take care of the pets.</p>
+      <div class="exemplos"><span>Grooming bookings</span><span>Prices by size</span><span>Pet taxi</span><span>Day-before reminders</span></div>
     </div>
     <div class="nicho">
       <div style="font-size:2.4rem">💆‍♀️</div>
@@ -396,7 +487,7 @@
       <div class="valor">$997</div>
       <span class="a-partir">setup</span>
       <div class="mais">+ $119<small style="font-weight:500;color:var(--cinza)">/month</small></div>
-      <ul><li>One-page business website</li><li>Google Business Profile: your business on the map</li><li>Chatbot on your WhatsApp</li><li>Automatic booking</li><li>Google Business Profile kept fresh every month: photos, updates and reviews</li><li>Website maintenance included</li></ul>
+      <ul><li>One-page business website</li><li>Google Business Profile: your business on the map</li><li>Chatbot on your WhatsApp</li><li>Automatic booking</li><li>Day-before reminders and business dashboard</li><li>Google Business Profile kept fresh every month: photos, updates and reviews</li><li>Website maintenance included</li></ul>
       <a class="btn btn-zap zap-link" data-msg="Hi! I'm interested in the Website + Chatbot + Google Business Profile plan." href="#" style="justify-content:center">I want this</a>
     </div>
     <div class="preco">
@@ -406,7 +497,7 @@
       <div class="valor">$897</div>
       <span class="a-partir">setup</span>
       <div class="mais">+ $119<small style="font-weight:500;color:var(--cinza)">/month</small></div>
-      <ul><li>Google Business Profile: your business on the map</li><li>Chatbot on your WhatsApp</li><li>Automatic booking</li><li>Hands over to you when needed</li><li>Google Business Profile kept fresh every month: photos, updates and reviews</li></ul>
+      <ul><li>Google Business Profile: your business on the map</li><li>Chatbot on your WhatsApp</li><li>Automatic booking</li><li>Day-before reminders and business dashboard</li><li>Hands over to you when needed</li><li>Google Business Profile kept fresh every month: photos, updates and reviews</li></ul>
       <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Chatbot + Google Business Profile plan." href="#">I want this</a>
     </div>
   </div>
@@ -482,6 +573,7 @@
     <details><summary>Does a website alone put my business on Google Maps?</summary><p>No. What shows up on the map for "near me" searches is your Google Business Profile, not your website. That's why it comes with the chatbot plans. If you only get the website, you can add it for $297.</p></details>
     <details><summary>Is the Google Business Profile in my name?</summary><p>Yes. The profile is yours, and I'm added only as a manager to take care of it. Verification is done by Google itself and can take a few days.</p></details>
     <details><summary>Does the chatbot replace me?</summary><p>It handles the repetitive questions and bookings. When a customer needs something different, it hands the conversation over to you.</p></details>
+    <details><summary>What does the business dashboard show?</summary><p>Today's schedule, the next appointment, how many chats are in progress, who is waiting for the team, and the week's bookings, reschedules and cancellations. It opens on the shop's TV or your phone, with a username and password. Conversation content never appears on the dashboard.</p></details>
   </div>
 </section>
 
@@ -497,10 +589,24 @@
   </div>
 </section>
 
+<!-- CONTACT -->
+<section id="contato">
+  <div class="wrap center">
+    <span class="tag">Contact</span>
+    <h2>Talk to me</h2>
+    <p class="sub">Pick whatever is easiest for you. I'm the one who answers.</p>
+  </div>
+  <div class="wrap contatos">
+    <div class="contato"><div class="icone">💬</div><h3>WhatsApp</h3><div class="dado">+55 11 99411-1001</div><p>The fastest way: ask questions and get your free sample.</p><a class="btn btn-zap zap-link" data-msg="Hi! I found Acenou's website." href="#">Message me on WhatsApp</a></div>
+    <div class="contato"><div class="icone">✉️</div><h3>Email</h3><div class="dado">contato@acenou.com.br</div><p>For proposals, contracts and documents.</p><a class="btn btn-linha" href="mailto:contato@acenou.com.br">Send an email</a></div>
+    <div class="contato"><div class="icone">📍</div><h3>Where I work</h3><div class="dado">São Paulo, Brazil</div><p>Websites and chatbots built remotely, for clients in Brazil and abroad.</p><a class="btn btn-linha" href="#projetos">See projects</a></div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap foot">
     <a href="#" class="logo"><span>👋</span><span>Acen<b style="color:var(--laranja)">ou</b></span></a>
-    <div>Acenou · Arthur Ramos · CNPJ 49.004.678/0001-31 · São Paulo, Brazil · <a href="/privacidade.html" style="text-decoration:underline">Privacy (Portuguese)</a></div>
+    <div>Acenou · Arthur Ramos · CNPJ 49.004.678/0001-31 · São Paulo, Brazil · <a href="mailto:contato@acenou.com.br" style="text-decoration:underline">contato@acenou.com.br</a> · <a href="/privacidade.html" style="text-decoration:underline">Privacy (Portuguese)</a></div>
     <div><!-- TROCAR: link do Instagram --><a href="#" style="font-weight:600">Instagram</a></div>
   </div>
 </footer>
@@ -541,7 +647,7 @@
       opcoes: [['9:00 am','confirma'], ['11:30 am','confirma'], ['3:00 pm','confirma']]
     },
     confirma: {
-      bot: ['All set! ✅ Your appointment is booked.', 'I\'ll send you a reminder tomorrow morning. See you! 🐾'],
+      bot: ['All set! ✅ Your appointment is booked.', 'I\'ll send you a reminder the day before. See you! 🐾'],
       opcoes: [['🔄 Start over','inicio']]
     }
   };
