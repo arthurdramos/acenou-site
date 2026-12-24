@@ -1,6 +1,6 @@
 # Site da Acenou (acenou.com.br)
 
-Site estático de uma página, em português (`index.html`) e inglês (`en/index.html`), mais `privacidade.html`. Publicado pelo Netlify a cada push na branch `main` do repositório `arthurdramos/acenou-site`. O repositório é **público** de propósito: no plano gratuito do Netlify, repositório privado só publica commits de membros verificados, e os commits daqui eram barrados. Nunca colocar segredo neste repositório.
+Site estático de uma página, em português (`index.html`) e inglês (`en/index.html`), mais `privacidade.html`. Publicado pelo **GitHub Pages** a cada push na branch `main` do repositório `arthurdramos/acenou-site` (desde 24/12/2026; antes era Netlify, que ficou sem créditos). Domínio no arquivo `CNAME`; `_config.yml` tira o CLAUDE.md do ar. DNS na Hostinger: só os registros do site (A e www) apontam para o GitHub; os do e-mail (Brevo) não mudam. O repositório é **público**. Nunca colocar segredo neste repositório.
 
 ## Regras fixas
 - **Logo não muda:** emoji 👋 animado + "Acen" + "ou" em laranja (#FF6B3D), fonte Poppins 800. Favicon é o 👋.

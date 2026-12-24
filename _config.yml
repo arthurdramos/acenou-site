@@ -1,0 +1,4 @@
+# GitHub Pages: o que não vai para o ar
+exclude:
+  - CLAUDE.md
+  - _redirects
