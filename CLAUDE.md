@@ -12,3 +12,9 @@ Site estático de uma página, em português (`index.html`) e inglês (`en/index
 - **Duas línguas:** toda mudança de texto ou estrutura vale para `index.html` e `en/index.html`. Preços (iguais aos do `index.html`; mudou lá, muda aqui): Brasil: Chatbot + Google Meu Negócio R$597 + R$179/mês · Site + Chatbot + Google Meu Negócio R$697 + R$179/mês · Site institucional R$297 (pagamento único) · Só o Chatbot R$497 + R$149/mês · Google Meu Negócio R$197 (pagamento único) · Manutenção do site R$49/mês. Inglês em dólar: $897 + $119/mês · $997 + $119/mês · $497 · $697 + $99/mês · $297 · $50/mês.
 - **WhatsApp da Acenou:** 5511994111001 (constante `WHATSAPP` no topo do HTML).
 - Prometa só o que existe: nada de depoimentos, números ou clientes inventados.
+
+## Blog (`/blog/`)
+- Artigos em `_artigos/*.html` (cabeçalho entre `---`: titulo, descricao, data, slug, imagem, imagem_alt, credito; opcional atualizado, rascunho). `node gerar-blog.js` gera `blog/` e o `sitemap.xml`; `node gerar-blog.js --previa <pasta>` gera uma prévia com os agendados, fora do site.
+- Artigo com data no futuro fica na fila e é publicado sozinho na terça às 9h pelo GitHub Actions (`.github/workflows/publicar-blog.yml`). Só entra na fila o que a dona aprovou.
+- Ritmo: 1 artigo por semana, às terças. A pauta e o lembrete de segunda ficam no repositório do bot (`deploy/pauta-blog.json`, `lembrete-blog.js`).
+- Conteúdo útil de verdade, sem cliente, depoimento ou número inventado; preços só os oficiais acima; chatbot primeiro. Fotos CC0 com crédito embaixo (Openverse/StockSnap), comprimidas (até ~120 KB).

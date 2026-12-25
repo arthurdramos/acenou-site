@@ -1,0 +1,35 @@
+# Publica os artigos agendados do blog: toda terça às 9h de São Paulo (12h UTC).
+# Roda o gerador (node gerar-blog.js); se algum artigo da fila chegou na data, faz o commit e pede o build do GitHub Pages.
+# Só publica o que já está em _artigos/, que foi revisado e aprovado antes de entrar na fila.
+name: Publicar blog
+on:
+  schedule:
+    - cron: '0 12 * * 2'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: publicar-blog
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Gerar o blog
+        run: node gerar-blog.js
+      - name: Publicar se mudou
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then echo "Nenhum artigo novo hoje."; exit 0; fi
+          git config user.name "Acenou (publicação automática)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blog sitemap.xml
+          git commit -m "Blog: publicação automática de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "(o GitHub Pages vai publicar pelo push)"

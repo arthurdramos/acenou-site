@@ -4,7 +4,12 @@
 // Saída: blog/index.html, blog/<slug>/index.html e sitemap.xml. A pasta _artigos não vai para o ar (o GitHub Pages ignora "_").
 const fs = require('fs');
 const path = require('path');
-const RAIZ = __dirname;
+// Prévia com os agendados: node gerar-blog.js --previa <pasta>  (gera numa cópia; não mexe no site de verdade)
+const iPrevia = process.argv.indexOf('--previa');
+const PREVIA = iPrevia > 0 ? require('path').resolve(process.argv[iPrevia + 1] || 'previa-blog') : null;
+const FONTE = __dirname;
+const RAIZ = PREVIA || __dirname;
+if (PREVIA) { const fs0 = require('fs'), p0 = require('path'); fs0.rmSync(PREVIA, { recursive: true, force: true }); fs0.mkdirSync(p0.join(PREVIA, 'blog'), { recursive: true }); fs0.copyFileSync(p0.join(FONTE, 'index.html'), p0.join(PREVIA, 'index.html')); fs0.copyFileSync(p0.join(FONTE, 'blog', 'blog.css'), p0.join(PREVIA, 'blog', 'blog.css')); fs0.cpSync(p0.join(FONTE, 'blog', 'img'), p0.join(PREVIA, 'blog', 'img'), { recursive: true }); }
 const SITE = 'https://acenou.com.br';
 const WHATSAPP = '5511994111001';
 const hoje = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
@@ -83,11 +88,11 @@ const CHAMADA = `<div class="chamada">
   </div>
 </div>`;
 
-const dir = path.join(RAIZ, '_artigos');
+const dir = path.join(FONTE, '_artigos');
 const todos = fs.readdirSync(dir).filter((f) => f.endsWith('.html')).map((f) => ler(path.join(dir, f)));
 const slugs = new Set();
 for (const a of todos) { if (slugs.has(a.slug)) throw new Error('slug repetido: ' + a.slug); slugs.add(a.slug); }
-const prontos = todos.filter((a) => a.rascunho !== 'sim' && a.data <= hoje).sort((x, y) => y.data.localeCompare(x.data));
+const prontos = todos.filter((a) => a.rascunho !== 'sim' && (PREVIA || a.data <= hoje)).sort((x, y) => y.data.localeCompare(x.data));
 
 // limpa as páginas de artigos que saíram (só pastas geradas: as que têm index.html)
 const blogDir = path.join(RAIZ, 'blog');

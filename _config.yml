@@ -3,3 +3,4 @@ exclude:
   - CLAUDE.md
   - _redirects
   - gerar-blog.js
+  - .github

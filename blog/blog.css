@@ -63,6 +63,6 @@ footer{padding:48px 0 90px;color:var(--cinza);font-size:.9rem;border-top:1px sol
 .chamada{background:var(--azul);color:#fff;border-radius:var(--raio);padding:30px 28px;margin:44px 0 10px}
 .chamada h2{color:#fff;font-size:1.4rem;margin:0 0 8px}
 .chamada p{color:#d9e0ea;margin-bottom:18px}
-.chamada .botoes{display:flex;gap:12px;flex-wrap:wrap}
+.chamada .botoes{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .chamada .btn-linha{border-color:#fff;color:#fff}
 .chamada .btn-linha:hover{background:#fff;color:var(--azul)}
