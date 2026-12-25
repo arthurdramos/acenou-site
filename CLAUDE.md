@@ -8,6 +8,7 @@ Site estático de uma página, em português (`index.html`) e inglês (`en/index
 - **Nada vai para o ar sem aprovação:** push = site no ar. Mostre prévia ou print e espere o "pode".
 - **Mudança grande (visual, estrutura, seção nova):** primeiro um plano curto para aprovação, depois o código.
 - **Visual:** sem degradês, sem animação de rolagem. A estrutura e os textos atuais foram aprovados; não reescreva sem pedido.
+- **Ordem dos serviços (sempre):** chatbot, site, Google Meu Negócio, manutenção. Chatbot no WhatsApp ou Instagram, mesmo preço; o segundo canal é + R$79/mês e + R$97 de instalação ($49/mês e $97 no inglês). Lembrete na véspera só pelo WhatsApp (deixar claro).
 - **Duas línguas:** toda mudança de texto ou estrutura vale para `index.html` e `en/index.html`. Preços (iguais aos do `index.html`; mudou lá, muda aqui): Brasil: Chatbot + Google Meu Negócio R$597 + R$179/mês · Site + Chatbot + Google Meu Negócio R$697 + R$179/mês · Site institucional R$297 (pagamento único) · Só o Chatbot R$497 + R$149/mês · Google Meu Negócio R$197 (pagamento único) · Manutenção do site R$49/mês. Inglês em dólar: $897 + $119/mês · $997 + $119/mês · $497 · $697 + $99/mês · $297 · $50/mês.
 - **WhatsApp da Acenou:** 5511994111001 (constante `WHATSAPP` no topo do HTML).
 - Prometa só o que existe: nada de depoimentos, números ou clientes inventados.
