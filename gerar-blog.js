@@ -57,7 +57,7 @@ ${ld}</head>
   <div class="wrap nav">
     <a href="/" class="logo"><span class="mao">👋</span><span>Acen<b>ou</b></span></a>
     <nav class="menu">
-      <a href="/#servicos">Serviços</a>
+      <a href="/#recursos">Recursos</a>
       <a href="/#precos">Preços</a>
       <a href="/blog/" class="on">Blog</a>
       <a href="/#contato">Contato</a>
@@ -141,7 +141,7 @@ const alt = `    <xhtml:link rel="alternate" hreflang="pt-BR" href="${SITE}/"/>\
 const ultimo = prontos[0]?.data || hoje;
 fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[url(`${SITE}/`, '2026-12-25', alt), url(`${SITE}/en/`, '2026-12-25', alt), url(`${SITE}/privacidade.html`, '2026-12-25'),
+${[url(`${SITE}/`, '2026-12-28', alt), url(`${SITE}/en/`, '2026-12-25', alt), url(`${SITE}/privacidade.html`, '2026-12-25'),
   url(`${SITE}/blog/`, ultimo), ...prontos.map((a) => url(`${SITE}/blog/${a.slug}/`, a.atualizado || a.data))].join('\n')}
 </urlset>
 `);
