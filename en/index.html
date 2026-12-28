@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="facebook-domain-verification" content="7eawcua9rgnftcii9601xcxkyi4mnu">
 <title>Acenou · WhatsApp and Instagram chatbot for small businesses</title>
-<meta name="description" content="AI chatbot on WhatsApp and Instagram that answers and books your customers 24/7, plus websites and Google Business Profile for small businesses.">
+<meta name="description" content="AI chatbot on WhatsApp and Instagram that answers and books your customers 24/7. For small businesses.">
 <meta property="og:title" content="Acenou · Your customer waved, you answered.">
-<meta property="og:description" content="Automatic WhatsApp and Instagram customer service and websites for small businesses.">
+<meta property="og:description" content="Automatic WhatsApp and Instagram customer service for small businesses.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://acenou.com.br/en/">
 <link rel="canonical" href="https://acenou.com.br/en/">
@@ -16,9 +16,9 @@
 <link rel="alternate" hreflang="x-default" href="https://acenou.com.br/">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Acenou","url":"https://acenou.com.br/en/","inLanguage":"en",
-"description":"AI chatbot on WhatsApp and Instagram that answers and books your customers 24/7, plus websites and Google Business Profile for small businesses.","telephone":"+55 11 99411-1001","areaServed":{"@type":"Country","name":"Brazil"},
+"description":"AI chatbot on WhatsApp and Instagram that answers and books your customers 24/7. For small businesses.","telephone":"+55 11 99411-1001","areaServed":{"@type":"Country","name":"Brazil"},
 "knowsLanguage":["pt-BR","en","es"],"taxID":"49.004.678/0001-31",
-"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbot on WhatsApp and Instagram"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Business website"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Google Business Profile"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website maintenance"}}]}}
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI chatbot on WhatsApp and Instagram"}}]}}
 </script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -126,15 +126,12 @@
   @media(max-width:860px){.dores{grid-template-columns:1fr}}
 
   /* serviços */
-  .servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
   .card{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:32px;box-shadow:var(--sombra)}
   .card .icone{margin-bottom:18px}
   .card h3{font-size:1.25rem;margin-bottom:10px}
   .card p{color:var(--cinza);margin-bottom:14px}
   .card ul{list-style:none;display:grid;gap:7px;font-size:.95rem}
   .card li::before{content:"✓";color:var(--zap-escuro);font-weight:700;margin-right:8px}
-  @media(max-width:1000px){.servicos{grid-template-columns:1fr 1fr}}
-  @media(max-width:600px){.servicos{grid-template-columns:1fr}}
 
   /* nichos */
   .nichos{background:#fff;border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
@@ -163,7 +160,7 @@
   .preco.destaque .selo{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--laranja);color:#fff;font-size:.78rem;font-weight:700;padding:5px 14px;border-radius:999px;white-space:nowrap}
   .preco h3{font-size:1.25rem}
   .preco .desc{color:var(--cinza);font-size:.93rem;margin:6px 0 18px}
-  .valor{font-family:Poppins;font-weight:800;font-size:2.4rem;line-height:1}
+  .valor{font-family:Poppins,system-ui,sans-serif;font-weight:800;font-size:2.4rem;line-height:1}
   .valor small{font-size:.9rem;font-weight:500;color:var(--cinza)}
   .a-partir{font-size:.8rem;color:var(--cinza);font-weight:500}
   .mais{font-size:.95rem;color:var(--azul);font-weight:600;margin-top:6px}
@@ -177,15 +174,16 @@
   .pagamento{margin-top:28px;text-align:center;color:var(--cinza);font-size:.95rem}
   @media(max-width:860px){.precos{grid-template-columns:1fr}}
   .preco .nota-card{font-size:.85rem;color:var(--cinza);margin:-12px 0 18px}
-  .avulsos-tit{text-align:center;font-size:1.15rem;margin-top:46px}
-  .avulsos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
-  .avulso{background:var(--creme);border:1px solid var(--borda);border-radius:var(--raio);padding:22px 24px;display:flex;flex-direction:column;gap:8px}
-  .avulso h4{font-size:1.05rem}
-  .avulso p{color:var(--cinza);font-size:.92rem;flex:1}
-  .avulso .av-preco{font-weight:800;color:var(--azul);font-size:1.25rem}
-  .avulso .av-preco small{font-weight:500;color:var(--cinza);font-size:.82rem}
-  .avulso .btn{justify-content:center;padding:10px 18px;font-size:.92rem;margin-top:6px}
-  @media(max-width:860px){.avulsos{grid-template-columns:1fr}}
+  .preco .canal{font-size:.93rem;margin-top:10px}
+  .preco .dois{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--laranja-claro);border-radius:12px;padding:12px 14px;margin:-6px 0 20px;font-size:.9rem}
+  .preco .dois b{font-family:Poppins,system-ui,sans-serif;font-size:1.15rem;white-space:nowrap}
+  .preco .dois small{font-size:.78rem;font-weight:500}
+  .todos{background:var(--creme);border:1px solid var(--borda);border-radius:var(--raio);padding:28px;margin-top:22px}
+  .todos h3{font-size:1.15rem}
+  .todos ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;margin:16px 0 18px;font-size:.95rem}
+  .todos li::before{content:"✓";color:var(--zap-escuro);font-weight:700;margin-right:8px}
+  .todos p{border-top:1px solid var(--borda);padding-top:16px;font-size:.95rem}
+  @media(max-width:600px){.todos ul{grid-template-columns:1fr}}
 
   /* quem faz */
   .quem{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
@@ -347,7 +345,6 @@
   <div class="wrap nav">
     <a href="#" class="logo"><span class="mao">👋</span><span>Acen<b>ou</b></span></a>
     <nav class="menu">
-      <a href="#servicos">Services</a>
       <a href="#recursos">Features</a>
       <a href="#como">How it works</a>
       <a href="#precos">Pricing</a>
@@ -371,15 +368,15 @@
     <div>
       <span class="tag"><svg class="ico ico-pin ico-i" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg>Based in São Paulo, Brazil · Working with clients in Brazil and abroad</span>
       <h1>Your customer waved,<br><span>you answered.</span></h1>
-      <p>An assistant on your WhatsApp or Instagram that <strong>talks like a person</strong>: it understands what customers write, answers right away and books appointments on its own, even when you're busy. For <strong>small businesses</strong> that serve customers on WhatsApp and Instagram, with a website and Google Business Profile if you want them.</p>
+      <p>An assistant on your WhatsApp or Instagram that <strong>talks like a person</strong>: it understands what customers write, answers right away and books appointments on its own, even when you're busy. For <strong>small businesses</strong> that serve customers on WhatsApp and Instagram.</p>
       <div class="hero-ctas">
-        <a class="btn btn-zap zap-link" data-msg="Hi! I'd like to see a free website sample for my business." href="#">
+        <a class="btn btn-zap zap-link" data-msg="Hi! I'd like to see a free assistant sample for my business." href="#">
           <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.3 13H13v4.3c0 .6-.4 1-1 1s-1-.4-1-1V13H6.7c-.6 0-1-.4-1-1s.4-1 1-1H11V6.7c0-.6.4-1 1-1s1 .4 1 1V11h4.3c.6 0 1 .4 1 1s-.4 1-1 1z"/></svg>
           Get a free sample
         </a>
         <a class="btn btn-linha" href="#precos">See pricing</a>
       </div>
-      <p class="hero-obs"><svg class="ico ico-sparkles ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path pathLength="1" d="M20 3v4"/><path pathLength="1" d="M22 5h-4"/><path pathLength="1" d="M4 17v2"/><path pathLength="1" d="M5 18H3"/></svg>I build a sample website tailored to your business. You only pay if you like it.</p>
+      <p class="hero-obs"><svg class="ico ico-sparkles ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path pathLength="1" d="M20 3v4"/><path pathLength="1" d="M22 5h-4"/><path pathLength="1" d="M4 17v2"/><path pathLength="1" d="M5 18H3"/></svg>I build a sample assistant tailored to your business. You only pay if you like it.</p>
     </div>
 
     <!-- celular com demonstração -->
@@ -411,7 +408,7 @@
     <div class="dores">
       <div class="dor"><div class="icone"><svg class="ico ico-clock" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="10"/><path pathLength="1" d="M12 6v6l4 2"/></svg></div><h3>Unanswered messages</h3><p>You're with a client, someone asks for a price on WhatsApp, waits 2 hours… and books with someone else.</p></div>
       <div class="dor"><div class="icone"><svg class="ico ico-repeat" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m17 2 4 4-4 4"/><path pathLength="1" d="M3 11v-1a4 4 0 0 1 4-4h14"/><path pathLength="1" d="m7 22-4-4 4-4"/><path pathLength="1" d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></div><h3>The same questions</h3><p>"How much is it?", "Any openings today?", "Where are you?". You answer these dozens of times a week.</p></div>
-      <div class="dor"><div class="icone"><svg class="ico ico-search" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="11" cy="11" r="8"/><path pathLength="1" d="m21 21-4.3-4.3"/></svg></div><h3>Not on Google</h3><p>Someone searches "dog grooming near me" and your business isn't there. Whoever shows up gets the customer.</p></div>
+      <div class="dor"><div class="icone"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></div><h3>After hours</h3><p>A customer messages at 9pm or on a Sunday. By the time you see it, they've booked somewhere else.</p></div>
     </div>
   </div>
 </section>
@@ -443,41 +440,6 @@
     </div>
   </div>
   <p class="center compara-obs">And when it doesn't know the answer, it calls you.</p>
-</section>
-
-<!-- SERVIÇOS -->
-<section id="servicos">
-  <div class="wrap center">
-    <span class="tag">What I do</span>
-    <h2>Everything you need to be found and answer fast</h2>
-    <p class="sub">No technical hassle: I take care of everything and you just approve.</p>
-  </div>
-  <div class="wrap servicos">
-    <div class="card">
-      <div class="icone"><svg class="ico ico-bot" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 8V4H8"/><rect pathLength="1" width="16" height="12" x="4" y="8" rx="2"/><path pathLength="1" d="M2 14h2"/><path pathLength="1" d="M20 14h2"/><path pathLength="1" d="M15 13v2"/><path pathLength="1" d="M9 13v2"/></svg></div>
-      <h3>WhatsApp or Instagram chatbot</h3>
-      <p>An assistant that answers your customers instantly, 24 hours a day. Want both channels? The second one is + $49/month.</p>
-      <ul><li>Answers prices and hours</li><li>Books appointments</li><li>Reminds customers the day before (on WhatsApp)</li><li>Hands over to you when needed</li><li>Speaks in your business's voice</li><li>Replies in your customer's language</li></ul>
-    </div>
-    <div class="card">
-      <div class="icone"><svg class="ico ico-globe" viewBox="0 0 24 24" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="10"/><path pathLength="1" d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path pathLength="1" d="M2 12h20"/></svg></div>
-      <h3>Business website</h3>
-      <p>A page that presents your business and sends customers to your WhatsApp. Not an online store.</p>
-      <ul><li>Services and prices</li><li>Photos of your work</li><li>Map and opening hours</li><li>Book-on-WhatsApp button</li><li>Works perfectly on mobile</li></ul>
-    </div>
-    <div class="card">
-      <div class="icone"><svg class="ico ico-pin" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg></div>
-      <h3>Google Business Profile</h3>
-      <p>Your business on Google Maps when customers search "near me".</p>
-      <ul><li>Complete, verified profile</li><li>Services, prices and hours</li><li>Photos of your work</li><li>WhatsApp button</li></ul>
-    </div>
-    <div class="card">
-      <div class="icone"><svg class="ico ico-wrench" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
-      <h3>Maintenance</h3>
-      <p>New prices? A new promotion? Just send me a message.</p>
-      <ul><li>I update prices and services</li><li>I publish promotions</li><li>I swap photos</li><li>Support via WhatsApp</li></ul>
-    </div>
-  </div>
 </section>
 
 <!-- CHATBOT FEATURES -->
@@ -539,14 +501,14 @@
     <div class="nicho">
       <div class="icone"><svg class="ico ico-sparkles" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path pathLength="1" d="M20 3v4"/><path pathLength="1" d="M22 5h-4"/><path pathLength="1" d="M4 17v2"/><path pathLength="1" d="M5 18H3"/></svg></div>
       <h3>Beauty clinics</h3>
-      <p>Clients want to see results, know the price and book a consultation. A beautiful website builds trust, and the chatbot answers instantly, without you stopping a treatment.</p>
+      <p>Clients want to see results, know the price and book a consultation. The chatbot answers instantly, without you stopping a treatment.</p>
       <div class="exemplos"><span>Free consultation</span><span>Packages</span><span>Before and after</span><span>Appointment confirmation</span></div>
     </div>
     <div class="nicho">
       <div class="icone"><svg class="ico ico-hardhat" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path pathLength="1" d="M14 6a6 6 0 0 1 6 6v3"/><path pathLength="1" d="M4 15v-3a6 6 0 0 1 6-6"/><rect pathLength="1" x="2" y="15" width="20" height="4" rx="1"/></svg></div>
       <h3>Construction and contractors</h3>
-      <p>Clients want to see finished work before asking for a quote. A portfolio website builds credibility, and the chatbot collects the job details while you're on site.</p>
-      <div class="exemplos"><span>Project portfolio</span><span>Quote requests</span><span>Renovations</span><span>Flooring and painting</span></div>
+      <p>Clients ask for quotes at any hour. The chatbot collects the job details while you're on site.</p>
+      <div class="exemplos"><span>Site visits</span><span>Quote requests</span><span>Renovations</span><span>Flooring and painting</span></div>
     </div>
   </div>
   <p class="outros wrap"><strong>Also for:</strong> salons, barbershops, clinics and practices, gyms, auto shops, tutors and restaurants (answers menu questions and passes the order to you).<br>A different kind of business? <a class="zap-link" data-msg="Hi! I have a business in a different field, do you work with it?" href="#" style="color:var(--laranja-escuro);font-weight:600">Message me and let's talk →</a></p>
@@ -556,13 +518,13 @@
 <section id="como">
   <div class="wrap center">
     <span class="tag">How it works</span>
-    <h2>From "hi" to a live website, no headaches</h2>
+    <h2>From "hi" to a live assistant, no headaches</h2>
   </div>
   <div class="wrap passos">
     <div class="passo"><h3>You message me</h3><p>On WhatsApp. Tell me about your business or just send me your Instagram.</p></div>
-    <div class="passo"><h3>Free sample</h3><p>I build a sample website tailored to your business. No commitment.</p></div>
-    <div class="passo"><h3>Like it? Deal.</h3><p>You pay half to start and I finish it with your photos and information.</p></div>
-    <div class="passo"><h3>Live!</h3><p>You approve, pay the rest, and your website (and chatbot) starts working.</p></div>
+    <div class="passo"><h3>Free sample</h3><p>I build a sample assistant tailored to your business. No commitment.</p></div>
+    <div class="passo"><h3>Like it? Deal.</h3><p>You pick a plan and send me your services, prices, hours and rules. I set everything up.</p></div>
+    <div class="passo"><h3>Live!</h3><p>You test it, approve it, and the assistant starts serving your customers.</p></div>
   </div>
 </section>
 
@@ -571,52 +533,46 @@
   <div class="wrap center">
     <span class="tag">Pricing</span>
     <h2>Fair prices, no surprises</h2>
-    <p class="sub">No contracts. No hidden fees. Prices in US dollars.</p>
+    <p class="sub">No setup fee. All three plans include everything: only the contract length changes. Prices in US dollars.</p>
   </div>
   <div class="wrap precos">
-    <div class="preco">
-      <h3>Chatbot + Google Business Profile</h3>
-      <p class="desc">For Instagram-first businesses: on the map and answering instantly.</p>
-      <span class="a-partir">starting at</span>
-      <div class="valor">$897</div>
-      <span class="a-partir">setup</span>
-      <div class="mais">+ $119<small style="font-weight:500;color:var(--cinza)">/month</small></div>
-      <ul><li>Chatbot on your WhatsApp or Instagram</li><li>Automatic booking</li><li>Day-before reminders and business dashboard</li><li>Hands over to you when needed</li><li>Google Business Profile: your business on the map</li><li>Google Business Profile kept fresh every month: photos and updates</li></ul>
-      <p class="nota-card">Both channels (WhatsApp and Instagram): + $49/month and + $97 setup. Day-before reminders on WhatsApp.</p>
-      <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Chatbot + Google Business Profile plan." href="#">I want this</a>
-    </div>
     <div class="preco destaque">
-      <span class="selo"><svg class="ico ico-star ico-i" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>Most complete</span>
-      <h3>Website + Chatbot + Google Business Profile</h3>
-      <p class="desc">To show up on Google Maps and answer instantly, 24/7.</p>
-      <span class="a-partir">starting at</span>
-      <div class="valor">$997</div>
-      <span class="a-partir">setup</span>
-      <div class="mais">+ $119<small style="font-weight:500;color:var(--cinza)">/month</small></div>
-      <ul><li>Chatbot on your WhatsApp or Instagram</li><li>Automatic booking</li><li>Day-before reminders and business dashboard</li><li>One-page business website</li><li>Google Business Profile: your business on the map</li><li>Google Business Profile kept fresh every month: photos and updates</li><li>Website maintenance included</li></ul>
-      <p class="nota-card">Both channels (WhatsApp and Instagram): + $49/month and + $97 setup. Day-before reminders on WhatsApp.</p>
-      <a class="btn btn-zap zap-link" data-msg="Hi! I'm interested in the Website + Chatbot + Google Business Profile plan." href="#" style="justify-content:center">I want this</a>
+      <span class="selo"><svg class="ico ico-star ico-i" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>Best price</span>
+      <h3>12 months</h3>
+      <p class="desc">The lowest monthly price.</p>
+      <div class="valor">$119<small>/month</small></div>
+      <p class="canal">On 1 channel: WhatsApp <strong>or</strong> Instagram</p>
+      <ul><li>12-month contract</li><li>Billed monthly</li><li>No setup fee</li></ul>
+      <p class="dois"><span>WhatsApp <strong>and</strong> Instagram</span><b>$168<small>/month</small></b></p>
+      <a class="btn btn-zap zap-link" data-msg="Hi! I'm interested in the 12-month chatbot plan." href="#">I want this</a>
     </div>
     <div class="preco">
-      <h3>Business website</h3>
-      <p class="desc">Your professional home on the web, to build trust.</p>
-      <span class="a-partir">starting at</span>
-      <div class="valor">$497</div>
-      <span class="a-partir">one-time payment</span>
-      <ul><li>One-page business website</li><li>Services, photos, map and hours</li><li>WhatsApp button</li><li>Mobile-optimized</li><li>Tweaks included in the 1st month</li></ul>
-      <p class="nota-card"><svg class="ico ico-pin ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg>To show up on Google Maps, add a Google Business Profile ($297).</p>
-      <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Website plan." href="#">I want this</a>
+      <h3>6 months</h3>
+      <p class="desc">A balance of length and price.</p>
+      <div class="valor">$125<small>/month</small></div>
+      <p class="canal">On 1 channel: WhatsApp <strong>or</strong> Instagram</p>
+      <ul><li>6-month contract</li><li>Billed monthly</li><li>No setup fee</li></ul>
+      <p class="dois"><span>WhatsApp <strong>and</strong> Instagram</span><b>$174<small>/month</small></b></p>
+      <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the 6-month chatbot plan." href="#">I want this</a>
+    </div>
+    <div class="preco">
+      <h3>3 months</h3>
+      <p class="desc">Start with a shorter contract.</p>
+      <div class="valor">$139<small>/month</small></div>
+      <p class="canal">On 1 channel: WhatsApp <strong>or</strong> Instagram</p>
+      <ul><li>3-month contract</li><li>Billed monthly</li><li>No setup fee</li></ul>
+      <p class="dois"><span>WhatsApp <strong>and</strong> Instagram</span><b>$188<small>/month</small></b></p>
+      <a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the 3-month chatbot plan." href="#">I want this</a>
     </div>
   </div>
   <div class="wrap">
-    <h3 class="avulsos-tit">Only need one piece? Standalone services</h3>
-    <div class="avulsos">
-      <div class="avulso"><h4><svg class="ico ico-bot ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 8V4H8"/><rect pathLength="1" width="16" height="12" x="4" y="8" rx="2"/><path pathLength="1" d="M2 14h2"/><path pathLength="1" d="M20 14h2"/><path pathLength="1" d="M15 13v2"/><path pathLength="1" d="M9 13v2"/></svg>Chatbot only</h4><p>For those who already manage their own Google Business Profile and just want to answer instantly, 24/7, on WhatsApp or Instagram.</p><div class="av-preco">$697 <small>setup + $99/month · both channels, + $49/month</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Chatbot only plan." href="#">I want this</a></div>
-      <div class="avulso"><h4><svg class="ico ico-pin ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg>Google Business Profile</h4><p>Your Google Maps profile set up: categories, services, photos, hours and a WhatsApp button.</p><div class="av-preco">$297 <small>one-time</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in the Google Business Profile setup." href="#">I want this</a></div>
-      <div class="avulso"><h4><svg class="ico ico-wrench ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Website maintenance</h4><p>Already have a website? I update prices, promotions and photos, with WhatsApp support. Cancel anytime.</p><div class="av-preco">$50 <small>/month</small></div><a class="btn btn-linha zap-link" data-msg="Hi! I'm interested in Maintenance." href="#">I want this</a></div>
+    <div class="todos">
+      <h3>Every plan includes</h3>
+      <ul><li>Talks like a person, no robot menus</li><li>Answers prices and hours, 24/7</li><li>Books, reschedules and cancels in the chat</li><li>Day-before reminders, on WhatsApp</li><li>Hands over to you when needed</li><li>Business dashboard, on your TV or phone</li><li>Speaks in your business's voice</li><li>Replies in your customer's language</li></ul>
+      <p><strong>Use both channels?</strong> The assistant answers on WhatsApp and on Instagram Direct for $49 more per month, on any plan. You can start with one and add the other later.</p>
     </div>
   </div>
-  <p class="pagamento wrap"><svg class="ico ico-card ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" width="20" height="14" x="2" y="5" rx="2"/><path pathLength="1" d="M2 10h20"/></svg>Card or bank transfer · <strong>50% to start, 50% on delivery</strong> · You approve before paying the rest</p>
+  <p class="pagamento wrap"><svg class="ico ico-card ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" width="20" height="14" x="2" y="5" rx="2"/><path pathLength="1" d="M2 10h20"/></svg>Card or bank transfer</p>
 </section>
 
 <!-- PROJETOS -->
@@ -656,7 +612,7 @@
       <span class="tag">About</span>
       <h2>Hi, I'm Arthur 👋</h2>
       <p>I've lived in São Paulo for 7 years, in the Ipiranga neighborhood, and I created Acenou to help small businesses get found online and serve their customers better.</p>
-      <p>No big agency, no call center: <strong>you talk directly to me</strong>, from the first "hi" until your website is live. And if you need to change something later, just message me on WhatsApp.</p>
+      <p>No big agency, no call center: <strong>you talk directly to me</strong>, from the first "hi" until your assistant is live. And if you need to change something later, just message me on WhatsApp.</p>
       <p class="assinatura">Arthur · Founder of Acenou</p>
     </div>
   </div>
@@ -670,17 +626,12 @@
   </div>
   <div class="wrap faq">
     <details><summary>Does the chatbot sound like a robot?</summary><p>No. There's no "press 1" menu. It understands messages the way customers write them, with slang, abbreviations and typos, and answers with your business information: prices, hours, services and availability. When it doesn't know something or the customer asks for a person, it calls you. It answers written messages. It can't understand voice notes or photos yet: in those cases, it asks the customer to type.</p></details>
-    <details><summary>Do I need to be tech-savvy?</summary><p>No. You send me the information and photos on WhatsApp and I do the rest. You just approve.</p></details>
-    <details><summary>Is the free sample really free?</summary><p>Yes. I build a sample using your business's public information so you can see how it would look. If you don't like it, you pay nothing.</p></details>
-    <details><summary>Can the website sell online, like a store?</summary><p>No. It's a business website: it shows your services, prices, photos, address and hours, and sends customers straight to your WhatsApp to book or buy. An online store with a cart and online payments is a different kind of project.</p></details>
-    <details><summary>How long does it take?</summary><p>Once you send me the photos and information, your website is ready in a few days.</p></details>
-    <details><summary>Can I change things later?</summary><p>Yes. Tweaks are included in the first month. After that, you can subscribe to maintenance or request one-off changes.</p></details>
-    <details><summary>Is there a mandatory monthly fee?</summary><p>No. The Website plan is a one-time payment. Monthly fees only apply to the chatbot plans, which need a server running 24/7 and include monthly care of your Google Business Profile, and to maintenance, which is optional.</p></details>
-    <details><summary>What about the domain (yourbusiness.com)?</summary><p>The domain is registered in your name and costs around $15 a year for a .com. I handle the whole setup for you.</p></details>
-    <details><summary>I already have a website. Can I get just the chatbot?</summary><p>Yes. The Chatbot + Google Business Profile plan is $897 setup + $119/month and also puts your business on Google Maps. If you only want the chatbot, it's $697 setup + $99/month. It works on your WhatsApp or Instagram, with or without a website.</p></details>
-    <details><summary>Does it work on Instagram too?</summary><p>Yes. The assistant answers your Instagram Direct messages just like on WhatsApp: it answers questions, books appointments and calls you when needed. The price is the same on whichever channel you choose; to have both, the second one is + $49/month and + $97 setup. One difference: day-before reminders are sent on WhatsApp, because Instagram doesn't allow messaging someone who hasn't talked to the business in the last 24 hours. When someone books on Instagram, the assistant asks for their WhatsApp number for the reminder. If your business only uses Instagram, there are no day-before reminders.</p></details>
-    <details><summary>Does a website alone put my business on Google Maps?</summary><p>No. What shows up on the map for "near me" searches is your Google Business Profile, not your website. That's why it comes with the chatbot plans. If you only get the website, you can add it for $297.</p></details>
-    <details><summary>Is the Google Business Profile in my name?</summary><p>Yes. The profile is yours, and I'm added only as a manager to take care of it. Verification is done by Google itself and can take a few days.</p></details>
+    <details><summary>Do I need to be tech-savvy?</summary><p>No. You send me your business information on WhatsApp and I do the rest. You just test and approve.</p></details>
+    <details><summary>Is the free sample really free?</summary><p>Yes. I build a sample assistant using your business's public information so you can see how it would work. If you don't like it, you pay nothing.</p></details>
+    <details><summary>Can I change things later?</summary><p>Yes. New price, new hours or a new service? Just message me on WhatsApp and I update the assistant.</p></details>
+    <details><summary>What's the difference between the plans?</summary><p>Only the contract length and the monthly price: 12 months at $119, 6 months at $125 or 3 months at $139. The assistant is the same in all three, billing is monthly and there is no setup fee. When your term is about to end, I let you know before renewing.</p></details>
+    <details><summary>Do I need a website?</summary><p>No. The assistant works directly on your WhatsApp or Instagram, with or without a website.</p></details>
+    <details><summary>Does it work on Instagram too?</summary><p>Yes. The assistant answers your Instagram Direct messages just like on WhatsApp: it answers questions, books appointments and calls you when needed. The price is the same on whichever channel you choose; to have both, the second one is + $49/month. One difference: day-before reminders are sent on WhatsApp, because Instagram doesn't allow messaging someone who hasn't talked to the business in the last 24 hours. When someone books on Instagram, the assistant asks for their WhatsApp number for the reminder. If your business only uses Instagram, there are no day-before reminders.</p></details>
     <details><summary>Does the chatbot replace me?</summary><p>It handles the repetitive questions and bookings. When a customer needs something different, it hands the conversation over to you.</p></details>
     <details><summary>What does the business dashboard show?</summary><p>Today's schedule, the next appointment, how many chats are in progress, who is waiting for the team, and the week's bookings, reschedules and cancellations. It opens on the shop's TV or your phone, with a username and password. Conversation content never appears on the dashboard.</p></details>
   </div>
@@ -690,8 +641,8 @@
 <section style="padding-top:0">
   <div class="cta-final">
     <h2>Your customer is already waving. 👋</h2>
-    <p>Message me on WhatsApp and I'll build a free sample website for your business.</p>
-    <a class="btn btn-zap zap-link" data-msg="Hi! I'd like a free sample website for my business." href="#">
+    <p>Message me on WhatsApp and I'll build a free sample assistant for your business.</p>
+    <a class="btn btn-zap zap-link" data-msg="Hi! I'd like a free sample assistant for my business." href="#">
       <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.8-5.3 11.8-11.9 0-3.2-1.2-6.2-3.3-8.3z"/></svg>
       Message me on WhatsApp
     </a>

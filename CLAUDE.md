@@ -10,7 +10,7 @@ Site estático de uma página, em português (`index.html`) e inglês (`en/index
 - **Visual:** sem degradês, sem animação de rolagem. A estrutura e os textos atuais foram aprovados; não reescreva sem pedido.
 - **Só planos de chatbot no site (desde 28/12/2026):** site, Google Meu Negócio e manutenção continuam sendo vendidos, mas por fora: não anunciar aqui. Chatbot no WhatsApp ou Instagram, mesmo preço; o segundo canal é + R$79/mês em qualquer plano. Lembrete na véspera só pelo WhatsApp (deixar claro).
 - **Planos (sem taxa de instalação, cobrança mensal):** Anual R$179/mês (contrato de 12 meses) · Semestral R$189/mês (6 meses) · Trimestral R$209/mês (3 meses). Não escrever "sem fidelidade" nem "cancele quando quiser". Mudou aqui, mude também na ficha da Ari (`bot/negocios/acenou.json`).
-- **Duas línguas:** toda mudança de texto ou estrutura vale para `index.html` e `en/index.html`. **Pendente:** o inglês ainda está com os planos antigos em dólar ($897 + $119/mês · $997 + $119/mês · $497 · $697 + $99/mês · $297 · $50/mês), esperando a decisão dos preços novos.
+- **Duas línguas:** toda mudança de texto ou estrutura vale para `index.html` e `en/index.html`. Preços em inglês, em dólar (desde 28/12/2026): 12 meses $119/mês · 6 meses $125/mês · 3 meses $139/mês · segundo canal + $49/mês · sem taxa de instalação.
 - **WhatsApp da Acenou:** 5511994111001 (constante `WHATSAPP` no topo do HTML).
 - Prometa só o que existe: nada de depoimentos, números ou clientes inventados.
 
