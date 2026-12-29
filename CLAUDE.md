@@ -16,6 +16,6 @@ Site estático de uma página, em português (`index.html`) e inglês (`en/index
 
 ## Blog (`/blog/`)
 - Artigos em `_artigos/*.html` (cabeçalho entre `---`: titulo, descricao, data, slug, imagem, imagem_alt, credito; opcional atualizado, rascunho). `node gerar-blog.js` gera `blog/` e o `sitemap.xml`; `node gerar-blog.js --previa <pasta>` gera uma prévia com os agendados, fora do site.
-- Artigo com data no futuro fica na fila e é publicado sozinho na terça às 9h pelo GitHub Actions (`.github/workflows/publicar-blog.yml`). Só entra na fila o que a dona aprovou.
+- Artigo com data no futuro fica na fila e é publicado sozinho na terça pelo GitHub Actions (9h17, com novas tentativas às 11h43, 15h23 e na quarta às 9h17) (`.github/workflows/publicar-blog.yml`). Só entra na fila o que a dona aprovou.
 - Ritmo: 1 artigo por semana, às terças. A pauta e o lembrete de segunda ficam no repositório do bot (`deploy/pauta-blog.json`, `lembrete-blog.js`).
 - Conteúdo útil de verdade, sem cliente, depoimento ou número inventado; preços só os oficiais acima; chatbot primeiro. Fotos CC0 com crédito embaixo (Openverse/StockSnap), comprimidas (até ~120 KB).
