@@ -328,6 +328,8 @@
 
   footer{padding:48px 0 90px;color:var(--cinza);font-size:.9rem}
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .hero-obs+.hero-obs{margin-top:-16px}
+  .marcas{margin-top:18px;font-size:.78rem;opacity:.85}
   .foot .logo{font-size:1.25rem;color:var(--azul)}
 
   /* botão flutuante */
@@ -379,6 +381,7 @@
         <a class="btn btn-linha" href="#precos">Ver preços</a>
       </div>
       <p class="hero-obs"><svg class="ico ico-sparkles ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path pathLength="1" d="M20 3v4"/><path pathLength="1" d="M22 5h-4"/><path pathLength="1" d="M4 17v2"/><path pathLength="1" d="M5 18H3"/></svg>Eu monto um exemplo do assistente com a cara do seu negócio. Você só paga se gostar.</p>
+      <p class="hero-obs"><svg class="ico ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path pathLength="1" d="m9 12 2 2 4-4"/></svg>Usa a <strong>API oficial da Meta</strong> para WhatsApp e Instagram.</p>
     </div>
 
     <!-- celular com demonstração -->
@@ -628,6 +631,7 @@
   </div>
   <div class="wrap faq">
     <details><summary>O chatbot responde como robô?</summary><p>Não. Ele não usa menu de "digite 1". Entende a mensagem do jeito que o cliente escreve, com gíria, abreviação e erro de digitação, e responde com as informações do seu negócio: preços, horários, serviços e agenda. Quando não sabe ou o cliente pede uma pessoa, ele chama você. Ele responde mensagens escritas. Áudio e foto ele ainda não entende: nesses casos, pede para o cliente escrever.</p></details>
+    <details><summary>O chatbot usa a API oficial da Meta?</summary><p>Usa. O assistente se conecta pela API oficial do WhatsApp e do Instagram, o caminho que a própria Meta oferece para empresas. Não é extensão de navegador nem WhatsApp modificado. Você autoriza a conexão na tela da Meta e não precisa me passar sua senha.</p></details>
     <details><summary>Preciso entender de tecnologia?</summary><p>Não. Você me manda as informações do seu negócio pelo WhatsApp e eu faço todo o resto. Você só testa e aprova.</p></details>
     <details><summary>O exemplo grátis é grátis mesmo?</summary><p>Sim. Eu monto um exemplo do assistente com as informações públicas do seu negócio pra você ver como ficaria. Se não gostar, não paga nada.</p></details>
     <details><summary>Posso mudar coisas depois?</summary><p>Pode. Mudou um preço, um horário ou um serviço? É só me avisar no WhatsApp que eu atualizo o assistente.</p></details>
@@ -671,6 +675,7 @@
     <div>Acenou · Arthur Ramos · CNPJ 49.004.678/0001-31 · São Paulo – SP · <a href="mailto:contato@acenou.com.br" style="text-decoration:underline">contato@acenou.com.br</a> · <a href="/blog/" style="text-decoration:underline">Blog</a> · <a href="/privacidade.html" style="text-decoration:underline">Privacidade</a></div>
     <div><a href="https://www.instagram.com/acenou.brasil/" target="_blank" rel="noopener" style="font-weight:600"><svg class="ico ico-insta ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" width="20" height="20" x="2" y="2" rx="5" ry="5"/><path pathLength="1" d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path pathLength="1" d="M17.5 6.5h.01"/></svg>@acenou.brasil</a></div>
   </div>
+  <p class="wrap marcas">WhatsApp, Instagram e Meta são marcas da Meta Platforms, Inc. A Acenou é uma empresa independente.</p>
 </footer>
 
 <a class="zap-flutuante zap-link" data-msg="Oi! Vim pelo site da Acenou." href="#" aria-label="Falar no WhatsApp">
