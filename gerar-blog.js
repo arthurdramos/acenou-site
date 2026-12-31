@@ -68,7 +68,7 @@ ${ld}</head>
 ${corpo}
 <footer>
   <div class="wrap foot">
-    <a href="/" class="logo"><span>👋</span><span>Acen<b style="color:var(--laranja)">ou</b></span></a>
+    <a href="/" class="logo"><span class="mao">👋</span><span>Acen<b>ou</b></span></a>
     <div>Acenou · Arthur Ramos · CNPJ 49.004.678/0001-31 · <a href="mailto:contato@acenou.com.br" style="text-decoration:underline">contato@acenou.com.br</a> · <a href="/privacidade.html" style="text-decoration:underline">Privacidade</a></div>
     <div><a href="https://www.instagram.com/acenou.brasil/" target="_blank" rel="noopener" style="font-weight:600">@acenou.brasil</a></div>
   </div>

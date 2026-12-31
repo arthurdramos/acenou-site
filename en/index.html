@@ -331,6 +331,9 @@
   .hero-obs+.hero-obs{margin-top:-16px}
   .marcas{margin-top:18px;font-size:.78rem;opacity:.85}
   .foot .logo{font-size:1.25rem;color:var(--azul)}
+  .foot .logo,.foot .logo b{transition:color .2s}
+  .foot .logo:hover,.foot .logo:focus-visible{color:var(--laranja)}
+  .foot .logo:hover b,.foot .logo:focus-visible b{color:var(--azul)}
 
   /* botão flutuante */
   .zap-flutuante{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:var(--zap);display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.45);z-index:60;transition:.2s}
@@ -682,7 +685,7 @@
 
 <footer>
   <div class="wrap foot">
-    <a href="#" class="logo"><span>👋</span><span>Acen<b style="color:var(--laranja)">ou</b></span></a>
+    <a href="#" class="logo"><span class="mao">👋</span><span>Acen<b>ou</b></span></a>
     <div>Acenou · Arthur Ramos · CNPJ 49.004.678/0001-31 · São Paulo, Brazil · <a href="mailto:contato@acenou.com.br" style="text-decoration:underline">contato@acenou.com.br</a> · <a href="/privacidade.html" style="text-decoration:underline">Privacy (Portuguese)</a></div>
     <div><a href="https://www.instagram.com/acenou.brasil/" target="_blank" rel="noopener" style="font-weight:600"><svg class="ico ico-insta ico-i lar" viewBox="0 0 24 24" aria-hidden="true"><rect pathLength="1" width="20" height="20" x="2" y="2" rx="5" ry="5"/><path pathLength="1" d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path pathLength="1" d="M17.5 6.5h.01"/></svg>@acenou.brasil</a></div>
   </div>
