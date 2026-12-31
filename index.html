@@ -326,6 +326,22 @@
   @media(max-width:760px){.compara{grid-template-columns:1fr}}
   .aviso{transition:opacity .4s,transform .4s} .aviso.escondido{opacity:0;transform:translateY(8px)}
 
+  /* entende áudio, foto e outros idiomas */
+  .entende{background:var(--azul);color:#fff}
+  .entende .sub{color:#C5CEDD}
+  .entende-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  .ent{background:#fff;color:var(--azul);border-radius:var(--raio);padding:26px 22px 22px;display:flex;flex-direction:column}
+  .ent h3{font-size:1.3rem;margin-bottom:6px}
+  .ent>p{color:var(--cinza);font-size:.97rem;margin-bottom:18px}
+  .ent .mini{flex:1;font-size:.9rem}
+  .voz{display:flex;align-items:center;gap:10px;min-width:190px}
+  .voz svg{flex:none}
+  .voz .ondas{flex:1;height:24px;color:#6B8F71}
+  .voz small{font-size:.72rem;color:#5d6b5f}
+  .falou{align-self:flex-end;max-width:88%;text-align:right;font-size:.82rem;font-style:italic;color:#5B6577;margin-top:-2px}
+  .fotinha{display:grid;place-items:center;height:104px;min-width:170px;background:#B9C7D6;border-radius:9px;font-size:3.6rem;line-height:1;margin:-2px -6px 6px}
+  @media(max-width:900px){.entende-grid{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}}
+
   footer{padding:48px 0 90px;color:var(--cinza);font-size:.9rem}
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
   .hero-obs+.hero-obs{margin-top:-16px}
@@ -375,7 +391,7 @@
     <div>
       <span class="tag"><svg class="ico ico-pin ico-i" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg>De São Paulo para todo o Brasil</span>
       <h1>Cliente acenou,<br><span>você atendeu.</span></h1>
-      <p>Um assistente no seu WhatsApp e/ou Instagram que <strong>conversa como gente</strong>: entende o que o cliente escreve, responde na hora e agenda sozinho, até quando você está ocupado.</p>
+      <p>Um assistente no seu WhatsApp e/ou Instagram que <strong>conversa como gente</strong>: entende texto, áudio e foto, responde na hora, até em outro idioma, e agenda sozinho enquanto você está ocupado.</p>
       <div class="hero-ctas">
         <a class="btn btn-zap zap-link" data-msg="Oi! Quero ver um exemplo grátis do assistente para o meu negócio." href="#">
           <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.3 13H13v4.3c0 .6-.4 1-1 1s-1-.4-1-1V13H6.7c-.6 0-1-.4-1-1s.4-1 1-1H11V6.7c0-.6.4-1 1-1s1 .4 1 1V11h4.3c.6 0 1 .4 1 1s-.4 1-1 1z"/></svg>
@@ -448,6 +464,43 @@
     </div>
   </div>
   <p class="center compara-obs">E quando ele não sabe responder, chama você.</p>
+</section>
+
+<!-- ÁUDIO, FOTO E IDIOMAS -->
+<section class="entende" id="entende">
+  <div class="wrap center">
+    <span class="tag">Do jeito que o cliente preferir</span>
+    <h2>Mandou áudio? Foto? Em inglês?<br>Ele entende.</h2>
+    <p class="sub">O cliente não precisa se adaptar ao seu atendimento. É o assistente que se adapta a ele.</p>
+  </div>
+  <div class="wrap entende-grid">
+    <div class="ent">
+      <h3>Ouve áudio</h3>
+      <p>O cliente fala, e a resposta chega por escrito.</p>
+      <div class="mini">
+        <div class="msg cli"><div class="voz"><svg width="18" height="18" viewBox="0 0 24 24" fill="#5d6b5f" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="ondas" viewBox="0 0 120 24" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="8" width="2.6" height="8" rx="1.3" fill="currentColor"/><rect x="5" y="5" width="2.6" height="14" rx="1.3" fill="currentColor"/><rect x="10" y="2" width="2.6" height="20" rx="1.3" fill="currentColor"/><rect x="15" y="7" width="2.6" height="10" rx="1.3" fill="currentColor"/><rect x="20" y="4" width="2.6" height="16" rx="1.3" fill="currentColor"/><rect x="25" y="0" width="2.6" height="24" rx="1.3" fill="currentColor"/><rect x="30" y="6" width="2.6" height="12" rx="1.3" fill="currentColor"/><rect x="35" y="3" width="2.6" height="18" rx="1.3" fill="currentColor"/><rect x="40" y="8" width="2.6" height="8" rx="1.3" fill="currentColor"/><rect x="45" y="1" width="2.6" height="22" rx="1.3" fill="currentColor"/><rect x="50" y="5" width="2.6" height="14" rx="1.3" fill="currentColor"/><rect x="55" y="7" width="2.6" height="10" rx="1.3" fill="currentColor"/><rect x="60" y="2" width="2.6" height="20" rx="1.3" fill="currentColor"/><rect x="65" y="0" width="2.6" height="24" rx="1.3" fill="currentColor"/><rect x="70" y="6" width="2.6" height="12" rx="1.3" fill="currentColor"/><rect x="75" y="4" width="2.6" height="16" rx="1.3" fill="currentColor"/><rect x="80" y="8" width="2.6" height="8" rx="1.3" fill="currentColor"/><rect x="85" y="3" width="2.6" height="18" rx="1.3" fill="currentColor"/><rect x="90" y="1" width="2.6" height="22" rx="1.3" fill="currentColor"/><rect x="95" y="7" width="2.6" height="10" rx="1.3" fill="currentColor"/><rect x="100" y="5" width="2.6" height="14" rx="1.3" fill="currentColor"/><rect x="105" y="2" width="2.6" height="20" rx="1.3" fill="currentColor"/><rect x="110" y="8" width="2.6" height="8" rx="1.3" fill="currentColor"/><rect x="115" y="6" width="2.6" height="12" rx="1.3" fill="currentColor"/></svg><small>0:06</small></div></div>
+        <div class="falou">"cês têm horário hoje pra cabelo e barba? depois das seis"</div>
+        <div class="msg bot">Tenho sim! 💈 Hoje dá às <b>18h30</b> ou às <b>19h</b>. Qual prefere?</div>
+      </div>
+    </div>
+    <div class="ent">
+      <h3>Vê foto</h3>
+      <p>Ele olha a imagem e continua a conversa a partir dela.</p>
+      <div class="mini">
+        <div class="msg cli"><div class="fotinha" aria-hidden="true">💅</div>faz igual essa? quanto fica?</div>
+        <div class="msg bot">Que linda! 😍 Fazemos sim: alongamento em gel fica <b>R$150</b>. Quer ver um horário?</div>
+      </div>
+    </div>
+    <div class="ent">
+      <h3>Fala outros idiomas</h3>
+      <p>Percebe o idioma sozinho. Você cadastra tudo em português.</p>
+      <div class="mini">
+        <div class="msg cli" lang="en">Hi! Is breakfast included?</div>
+        <div class="msg bot" lang="en">Hi! Yes, breakfast is included, from <b>7 to 10am</b>. ☕ Which dates are you looking at?</div>
+        <div class="msg cli" lang="en">Next weekend, 2 people</div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- RECURSOS DO CHATBOT -->
@@ -577,7 +630,7 @@
   <div class="wrap">
     <div class="todos">
       <h3>Todos os planos têm</h3>
-      <ul><li>Conversa como gente, sem menu de robô</li><li>Responde preços e horários, 24h por dia</li><li>Agenda, remarca e cancela pela conversa</li><li>Lembrete na véspera, pelo WhatsApp</li><li>Passa pra você quando precisa</li><li>Painel do negócio, na TV ou no celular</li><li>Fala do jeito do seu negócio</li><li>Responde em inglês, espanhol e outros idiomas</li></ul>
+      <ul><li>Conversa como gente, sem menu de robô</li><li>Entende áudio e foto</li><li>Responde preços e horários, 24h por dia</li><li>Agenda, remarca e cancela pela conversa</li><li>Lembrete na véspera, pelo WhatsApp</li><li>Passa pra você quando precisa</li><li>Painel do negócio, na TV ou no celular</li><li>Fala do jeito do seu negócio</li><li>Responde em inglês, espanhol e outros idiomas</li></ul>
       <p><strong>Atende nos dois canais?</strong> O assistente responde no WhatsApp e no Direct do Instagram por mais R$79 por mês, em qualquer plano. Dá para começar com um e adicionar o outro depois.</p>
     </div>
   </div>
@@ -646,7 +699,10 @@
     <h2>Perguntas frequentes</h2>
   </div>
   <div class="wrap faq">
-    <details><summary>O chatbot responde como robô?</summary><p>Não. Ele não usa menu de "digite 1". Entende a mensagem do jeito que o cliente escreve, com gíria, abreviação e erro de digitação, e responde com as informações do seu negócio: preços, horários, serviços e agenda. Quando não sabe ou o cliente pede uma pessoa, ele chama você. Ele também ouve os áudios e vê as fotos que o cliente manda. Se não conseguir entender um áudio, pede para mandar de novo ou escrever.</p></details>
+    <details><summary>O chatbot responde como robô?</summary><p>Não. Ele não usa menu de "digite 1". Entende a mensagem do jeito que o cliente escreve, com gíria, abreviação e erro de digitação, e responde com as informações do seu negócio: preços, horários, serviços e agenda. Quando não sabe ou o cliente pede uma pessoa, ele chama você.</p></details>
+    <details><summary>Ele entende áudio?</summary><p>Entende. O cliente manda o áudio, o assistente ouve e responde por escrito, na hora. Funciona no WhatsApp e no Instagram, em qualquer plano. Se tiver muito barulho e não der para entender, ele pede para mandar de novo ou escrever.</p></details>
+    <details><summary>Ele entende foto?</summary><p>Entende. O cliente manda a foto do pet, da unha que quer fazer ou do conserto que precisa, e o assistente olha e continua a conversa a partir dela. Funciona no WhatsApp e no Instagram, em qualquer plano. Comprovante de pagamento ele não confirma: passa para você conferir.</p></details>
+    <details><summary>Ele atende em outros idiomas?</summary><p>Atende. Ele percebe sozinho o idioma do cliente e responde em inglês, espanhol e outros, por texto ou quando o cliente manda áudio. Você não precisa falar o idioma nem traduzir nada: cadastra preços, horários e regras em português, e ele cuida do resto. Está incluso em todos os planos.</p></details>
     <details><summary>O chatbot usa a API oficial da Meta?</summary><p>Usa. O assistente se conecta pela API oficial do WhatsApp e do Instagram, o caminho que a própria Meta oferece para empresas. Não é extensão de navegador nem WhatsApp modificado. Você autoriza a conexão na tela da Meta e não precisa me passar sua senha.</p></details>
     <details><summary>Preciso entender de tecnologia?</summary><p>Não. Você me manda as informações do seu negócio pelo WhatsApp e eu faço todo o resto. Você só testa e aprova.</p></details>
     <details><summary>O exemplo grátis é grátis mesmo?</summary><p>Sim. Eu monto um exemplo do assistente com as informações públicas do seu negócio pra você ver como ficaria. Se não gostar, não paga nada.</p></details>
@@ -655,7 +711,7 @@
     <details><summary>Preciso ter site?</summary><p>Não. O assistente funciona direto no seu WhatsApp e/ou Instagram, com ou sem site.</p></details>
     <details><summary>Funciona no Instagram também?</summary><p>Funciona. O assistente responde o Direct do Instagram do mesmo jeito que no WhatsApp: tira dúvidas, agenda e chama você quando precisa. O preço é o mesmo, no canal que você escolher; para ter nos dois, o segundo sai por + R$79/mês. Uma diferença: o lembrete na véspera é enviado pelo WhatsApp, porque o Instagram não permite mandar mensagem para quem não falou com a loja nas últimas 24 horas. Quando alguém agenda pelo Instagram, o assistente pede o WhatsApp da pessoa para o lembrete. Se o seu negócio atender só pelo Instagram, não há lembrete na véspera.</p></details>
     <details><summary>O chatbot substitui meu atendimento?</summary><p>Ele resolve as perguntas repetidas e os agendamentos. Quando o cliente precisa de algo diferente, ele passa a conversa pra você.</p></details>
-    <details><summary>O que aparece no painel do negócio?</summary><p>A agenda do dia, o próximo atendimento, quantas conversas estão em andamento, quem está esperando a equipe e os agendamentos, remarcações e cancelamentos da semana. Abre na TV da loja ou no celular, com usuário e senha. O conteúdo das conversas não aparece no painel.</p></details>
+    <details><summary>O que aparece no painel do negócio?</summary><p>A agenda do dia, o próximo atendimento, quantas conversas estão em andamento, quem está esperando a equipe e os agendamentos, remarcações e cancelamentos da semana. Abre na TV da loja ou no celular, com usuário e senha. Com o acesso de dono, você também vê as conversas e as vendas do mês. O acesso da equipe mostra só as mensagens de quem pediu para falar com uma pessoa.</p></details>
   </div>
 </section>
 
