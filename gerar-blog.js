@@ -62,7 +62,10 @@ ${ld}</head>
       <a href="/blog/" class="on">Blog</a>
       <a href="/#contato">Contato</a>
     </nav>
+    <div class="nav-dir">
+    <a class="entrar" href="https://bot.acenou.com.br/meu-painel">Entrar</a>
     <a class="btn btn-zap" href="${zap('Oi! Vim pelo blog da Acenou e quero saber mais.')}" target="_blank" rel="noopener">${ZAP_SVG}<span class="txt">Falar no WhatsApp</span></a>
+    </div>
   </div>
 </header>
 ${corpo}
