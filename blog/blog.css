@@ -22,8 +22,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,248,241,.92);backdro
 .menu a:hover,.menu a.on{color:var(--laranja)}
 .nav .btn{padding:10px 18px;font-size:.9rem}
 .nav-dir{display:flex;align-items:center;gap:12px}
-.entrar{display:inline-flex;align-items:center;font-weight:600;font-size:.85rem;padding:7px 14px;border:1px solid var(--azul);border-radius:999px;color:var(--azul);white-space:nowrap;transition:.2s}
+.entrar{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.85rem;padding:7px 14px;border:1px solid var(--azul);border-radius:999px;color:var(--azul);white-space:nowrap;transition:.2s}
 .entrar:hover{background:var(--azul);color:#fff}
+.entrar svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.entrar .curto{display:none}
+@media(max-width:1180px){.entrar .longo{display:none}.entrar .curto{display:inline}}
+@media(max-width:350px){.nav-dir{gap:6px}.entrar{padding:7px 8px;gap:4px}.entrar svg{width:14px;height:14px}}
 @media(max-width:860px){.menu{display:none}.nav .btn .txt{display:none}.nav .btn{padding:10px 12px}}
 footer{padding:48px 0 90px;color:var(--cinza);font-size:.9rem;border-top:1px solid var(--borda);margin-top:40px}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}

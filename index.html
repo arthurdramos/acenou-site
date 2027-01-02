@@ -76,11 +76,14 @@
   .lang{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:.85rem;padding:7px 12px;border:1px solid var(--borda);border-radius:999px;background:#fff;transition:.2s}
   .lang:hover{border-color:var(--laranja);color:var(--laranja-escuro)}
   .lang svg{width:21px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
-  .entrar{display:inline-flex;align-items:center;font-weight:600;font-size:.85rem;padding:7px 14px;border:1px solid var(--azul);border-radius:999px;color:var(--azul);white-space:nowrap;transition:.2s}
+  .entrar{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.85rem;padding:7px 14px;border:1px solid var(--azul);border-radius:999px;color:var(--azul);white-space:nowrap;transition:.2s}
   .entrar:hover{background:var(--azul);color:#fff}
-  @media(max-width:420px){.nav-dir{gap:7px}.nav .lang{padding:7px 9px}.entrar{padding:7px 11px}}
-  @media(max-width:385px){.nav .lang svg{display:none}}
-  @media(max-width:350px){.nav .btn-zap{display:none}}
+  .entrar svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .entrar .curto{display:none}
+  @media(max-width:1180px){.entrar .longo{display:none}.entrar .curto{display:inline}}
+  @media(max-width:460px){.nav-dir{gap:6px}.nav .lang{padding:7px 8px}.nav .lang svg{display:none}.entrar{padding:7px 10px;gap:4px}.entrar svg{width:14px;height:14px}}
+  @media(max-width:385px){.nav-dir{gap:5px}.nav .lang{padding:7px 6px}.entrar{padding:7px 8px}}
+  @media(max-width:359px){.nav .btn-zap{display:none}}
   @media(max-width:1180px){.nav .btn .txt{display:none}.nav .btn{padding:10px 12px}}
 
   /* hero */
@@ -382,7 +385,7 @@
     </nav>
     <div class="nav-dir">
     <a class="lang" href="/en/" hreflang="en" lang="en" title="English version"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#B22234"/><path d="M0 4.6h60M0 10.8h60M0 16.9h60M0 23.1h60M0 29.2h60M0 35.4h60" stroke="#fff" stroke-width="3.08"/><rect width="26" height="21.5" fill="#3C3B6E"/></svg>EN</a>
-    <a class="entrar" href="https://bot.acenou.com.br/meu-painel">Entrar</a>
+    <a class="entrar" href="https://bot.acenou.com.br/meu-painel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span class="longo">Área do cliente</span><span class="curto">Entrar</span></a>
     <a class="btn btn-zap zap-link" data-msg="Oi! Vim pelo site da Acenou e quero saber mais." href="#">
       <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.8-5.3 11.8-11.9 0-3.2-1.2-6.2-3.3-8.3z"/></svg>
       <span class="txt">Falar no WhatsApp</span>
